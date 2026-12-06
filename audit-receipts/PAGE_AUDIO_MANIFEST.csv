@@ -1,0 +1,671 @@
+print_page,chapter_section,file,duration_s,status
+1,Preface,Print-Page-1.mp3,296.3,Verified
+2,Preface,Print-Page-2.mp3,278.2,Verified
+3,Preface,Print-Page-3.mp3,197.2,Verified
+4,Preface,Print-Page-4.mp3,135.4,Verified
+5,Preface,Print-Page-5.mp3,149.9,Verified
+7,Chapter 1: Functions and Graphs,Print-Page-7.mp3,110.3,Verified
+8,Chapter 1: Functions and Graphs,Print-Page-8.mp3,301.8,Verified
+9,Chapter 1: Functions and Graphs,Print-Page-9.mp3,425.7,Verified
+10,Chapter 1: Functions and Graphs,Print-Page-10.mp3,399.6,Verified
+11,Chapter 1: Functions and Graphs,Print-Page-11.mp3,321.1,Verified
+12,Chapter 1: Functions and Graphs,Print-Page-12.mp3,309.7,Verified
+13,Chapter 1: Functions and Graphs,Print-Page-13.mp3,246.0,Verified
+14,Chapter 1: Functions and Graphs,Print-Page-14.mp3,305.0,Verified
+15,Chapter 1: Functions and Graphs,Print-Page-15.mp3,55.8,Verified
+16,Chapter 1: Functions and Graphs,Print-Page-16.mp3,639.2,Verified
+17,Chapter 1: Functions and Graphs,Print-Page-17.mp3,250.6,Verified
+18,Chapter 1: Functions and Graphs,Print-Page-18.mp3,233.4,Verified
+19,Chapter 1: Functions and Graphs,Print-Page-19.mp3,474.1,Verified
+20,Chapter 1: Functions and Graphs,Print-Page-20.mp3,348.7,Verified
+21,Chapter 1: Functions and Graphs,Print-Page-21.mp3,379.2,Verified
+22,Chapter 1: Functions and Graphs,Print-Page-22.mp3,416.0,Verified
+23,Chapter 1: Functions and Graphs,Print-Page-23.mp3,460.4,Verified
+24,Chapter 1: Functions and Graphs,Print-Page-24.mp3,419.7,Verified
+25,Chapter 1: Functions and Graphs,Print-Page-25.mp3,557.1,Verified
+26,Chapter 1: Functions and Graphs,Print-Page-26.mp3,443.1,Verified
+27,Chapter 1: Functions and Graphs,Print-Page-27.mp3,218.6,Verified
+28,Chapter 1: Functions and Graphs,Print-Page-28.mp3,187.2,Verified
+29,Chapter 1: Functions and Graphs,Print-Page-29.mp3,274.3,Verified
+30,Chapter 1: Functions and Graphs,Print-Page-30.mp3,2223.4,Verified
+31,Chapter 1: Functions and Graphs,Print-Page-31.mp3,436.6,Verified
+32,Chapter 1: Functions and Graphs,Print-Page-32.mp3,265.4,Verified
+33,Chapter 1: Functions and Graphs,Print-Page-33.mp3,228.7,Verified
+34,Chapter 1: Functions and Graphs,Print-Page-34.mp3,195.5,Verified
+35,Chapter 1: Functions and Graphs,Print-Page-35.mp3,386.2,Verified
+36,Chapter 1: Functions and Graphs,Print-Page-36.mp3,406.3,Verified
+37,Chapter 1: Functions and Graphs,Print-Page-37.mp3,129.8,Verified
+38,Chapter 1: Functions and Graphs,Print-Page-38.mp3,190.2,Verified
+39,Chapter 1: Functions and Graphs,Print-Page-39.mp3,289.2,Verified
+40,Chapter 1: Functions and Graphs,Print-Page-40.mp3,258.0,Verified
+41,Chapter 1: Functions and Graphs,Print-Page-41.mp3,293.0,Verified
+42,Chapter 1: Functions and Graphs,Print-Page-42.mp3,144.6,Verified
+43,Chapter 1: Functions and Graphs,Print-Page-43.mp3,418.7,Verified
+44,Chapter 1: Functions and Graphs,Print-Page-44.mp3,340.1,Verified
+45,Chapter 1: Functions and Graphs,Print-Page-45.mp3,206.3,Verified
+46,Chapter 1: Functions and Graphs,Print-Page-46.mp3,442.6,Verified
+47,Chapter 1: Functions and Graphs,Print-Page-47.mp3,389.9,Verified
+48,Chapter 1: Functions and Graphs,Print-Page-48.mp3,329.4,Verified
+49,Chapter 1: Functions and Graphs,Print-Page-49.mp3,903.5,Verified
+50,Chapter 1: Functions and Graphs,Print-Page-50.mp3,493.7,Verified
+51,Chapter 1: Functions and Graphs,Print-Page-51.mp3,240.3,Verified
+52,Chapter 1: Functions and Graphs,Print-Page-52.mp3,181.8,Verified
+53,Chapter 1: Functions and Graphs,Print-Page-53.mp3,1574.3,Verified
+54,Chapter 1: Functions and Graphs,Print-Page-54.mp3,255.7,Verified
+55,Chapter 1: Functions and Graphs,Print-Page-55.mp3,305.9,Verified
+56,Chapter 1: Functions and Graphs,Print-Page-56.mp3,190.0,Verified
+57,Chapter 1: Functions and Graphs,Print-Page-57.mp3,182.7,Verified
+58,Chapter 1: Functions and Graphs,Print-Page-58.mp3,242.2,Verified
+59,Chapter 1: Functions and Graphs,Print-Page-59.mp3,268.4,Verified
+60,Chapter 1: Functions and Graphs,Print-Page-60.mp3,1893.1,Verified
+61,Chapter 1: Functions and Graphs,Print-Page-61.mp3,398.5,Verified
+62,Chapter 1: Functions and Graphs,Print-Page-62.mp3,399.5,Verified
+63,Chapter 1: Functions and Graphs,Print-Page-63.mp3,519.7,Verified
+64,Chapter 1: Functions and Graphs,Print-Page-64.mp3,511.4,Verified
+65,Chapter 1: Functions and Graphs,Print-Page-65.mp3,1644.6,Verified
+66,Chapter 1: Functions and Graphs,Print-Page-66.mp3,290.3,Verified
+67,Chapter 1: Functions and Graphs,Print-Page-67.mp3,101.4,Verified
+68,Chapter 1: Functions and Graphs,Print-Page-68.mp3,67.4,Verified
+69,Chapter 1: Functions and Graphs,Print-Page-69.mp3,279.0,Verified
+70,Chapter 1: Functions and Graphs,Print-Page-70.mp3,278.0,Verified
+71,Chapter 1: Functions and Graphs,Print-Page-71.mp3,311.2,Verified
+72,Chapter 1: Functions and Graphs,Print-Page-72.mp3,225.7,Verified
+73,Chapter 1: Functions and Graphs,Print-Page-73.mp3,981.2,Verified
+74,Chapter 1: Functions and Graphs,Print-Page-74.mp3,316.6,Verified
+75,Chapter 1: Functions and Graphs,Print-Page-75.mp3,299.5,Verified
+76,Chapter 1: Functions and Graphs,Print-Page-76.mp3,285.5,Verified
+77,Chapter 1: Functions and Graphs,Print-Page-77.mp3,223.0,Verified
+78,Chapter 1: Functions and Graphs,Print-Page-78.mp3,340.3,Verified
+79,Chapter 1: Functions and Graphs,Print-Page-79.mp3,1373.9,Verified
+80,Chapter 1: Functions and Graphs,Print-Page-80.mp3,373.5,Verified
+81,Chapter 1: Functions and Graphs,Print-Page-81.mp3,353.5,Verified
+82,Chapter 1: Functions and Graphs,Print-Page-82.mp3,507.4,Verified
+83,Chapter 1: Functions and Graphs,Print-Page-83.mp3,300.2,Verified
+84,Chapter 1: Functions and Graphs,Print-Page-84.mp3,494.3,Verified
+85,Chapter 1: Functions and Graphs,Print-Page-85.mp3,380.2,Verified
+86,Chapter 1: Functions and Graphs,Print-Page-86.mp3,362.2,Verified
+87,Chapter 1: Functions and Graphs,Print-Page-87.mp3,220.2,Verified
+88,Chapter 1: Functions and Graphs,Print-Page-88.mp3,193.7,Verified
+89,Chapter 1: Functions and Graphs,Print-Page-89.mp3,373.0,Verified
+90,Chapter 1: Functions and Graphs,Print-Page-90.mp3,179.6,Verified
+91,Chapter 1: Functions and Graphs,Print-Page-91.mp3,158.2,Verified
+92,Chapter 1: Functions and Graphs,Print-Page-92.mp3,295.9,Verified
+93,Chapter 1: Functions and Graphs,Print-Page-93.mp3,306.0,Verified
+94,Chapter 1: Functions and Graphs,Print-Page-94.mp3,307.6,Verified
+95,Chapter 1: Functions and Graphs,Print-Page-95.mp3,330.0,Verified
+96,Chapter 1: Functions and Graphs,Print-Page-96.mp3,338.0,Verified
+97,Chapter 1: Functions and Graphs,Print-Page-97.mp3,338.9,Verified
+98,Chapter 1: Functions and Graphs,Print-Page-98.mp3,237.0,Verified
+99,Chapter 1: Functions and Graphs,Print-Page-99.mp3,463.3,Verified
+100,Chapter 1: Functions and Graphs,Print-Page-100.mp3,312.1,Verified
+101,Chapter 1: Functions and Graphs,Print-Page-101.mp3,534.3,Verified
+102,Chapter 1: Functions and Graphs,Print-Page-102.mp3,280.5,Verified
+103,Chapter 1: Functions and Graphs,Print-Page-103.mp3,1678.8,Verified
+105,Chapter 2: Limits,Print-Page-105.mp3,74.4,Verified
+106,Chapter 2: Limits,Print-Page-106.mp3,478.8,Verified
+107,Chapter 2: Limits,Print-Page-107.mp3,170.6,Verified
+108,Chapter 2: Limits,Print-Page-108.mp3,211.1,Verified
+109,Chapter 2: Limits,Print-Page-109.mp3,248.4,Verified
+110,Chapter 2: Limits,Print-Page-110.mp3,307.0,Verified
+111,Chapter 2: Limits,Print-Page-111.mp3,259.9,Verified
+112,Chapter 2: Limits,Print-Page-112.mp3,251.2,Verified
+113,Chapter 2: Limits,Print-Page-113.mp3,264.1,Verified
+114,Chapter 2: Limits,Print-Page-114.mp3,250.4,Verified
+115,Chapter 2: Limits,Print-Page-115.mp3,305.5,Verified
+116,Chapter 2: Limits,Print-Page-116.mp3,1261.8,Verified
+117,Chapter 2: Limits,Print-Page-117.mp3,280.4,Verified
+118,Chapter 2: Limits,Print-Page-118.mp3,378.7,Verified
+119,Chapter 2: Limits,Print-Page-119.mp3,558.8,Verified
+120,Chapter 2: Limits,Print-Page-120.mp3,449.1,Verified
+121,Chapter 2: Limits,Print-Page-121.mp3,154.9,Verified
+122,Chapter 2: Limits,Print-Page-122.mp3,418.2,Verified
+123,Chapter 2: Limits,Print-Page-123.mp3,374.5,Verified
+124,Chapter 2: Limits,Print-Page-124.mp3,359.5,Verified
+125,Chapter 2: Limits,Print-Page-125.mp3,387.4,Verified
+126,Chapter 2: Limits,Print-Page-126.mp3,174.6,Verified
+127,Chapter 2: Limits,Print-Page-127.mp3,146.8,Verified
+128,Chapter 2: Limits,Print-Page-128.mp3,562.0,Verified
+129,Chapter 2: Limits,Print-Page-129.mp3,204.4,Verified
+130,Chapter 2: Limits,Print-Page-130.mp3,188.5,Verified
+131,Chapter 2: Limits,Print-Page-131.mp3,278.7,Verified
+132,Chapter 2: Limits,Print-Page-132.mp3,430.0,Verified
+133,Chapter 2: Limits,Print-Page-133.mp3,715.5,Verified
+134,Chapter 2: Limits,Print-Page-134.mp3,360.2,Verified
+135,Chapter 2: Limits,Print-Page-135.mp3,209.2,Verified
+136,Chapter 2: Limits,Print-Page-136.mp3,167.2,Verified
+137,Chapter 2: Limits,Print-Page-137.mp3,145.1,Verified
+138,Chapter 2: Limits,Print-Page-138.mp3,193.0,Verified
+139,Chapter 2: Limits,Print-Page-139.mp3,129.6,Verified
+140,Chapter 2: Limits,Print-Page-140.mp3,1517.6,Verified
+141,Chapter 2: Limits,Print-Page-141.mp3,358.8,Verified
+142,Chapter 2: Limits,Print-Page-142.mp3,319.0,Verified
+143,Chapter 2: Limits,Print-Page-143.mp3,406.2,Verified
+144,Chapter 2: Limits,Print-Page-144.mp3,273.7,Verified
+145,Chapter 2: Limits,Print-Page-145.mp3,334.5,Verified
+146,Chapter 2: Limits,Print-Page-146.mp3,262.5,Verified
+147,Chapter 2: Limits,Print-Page-147.mp3,342.5,Verified
+148,Chapter 2: Limits,Print-Page-148.mp3,316.3,Verified
+149,Chapter 2: Limits,Print-Page-149.mp3,221.8,Verified
+150,Chapter 2: Limits,Print-Page-150.mp3,668.7,Verified
+151,Chapter 2: Limits,Print-Page-151.mp3,220.5,Verified
+152,Chapter 2: Limits,Print-Page-152.mp3,195.3,Verified
+153,Chapter 2: Limits,Print-Page-153.mp3,562.5,Verified
+154,Chapter 2: Limits,Print-Page-154.mp3,300.4,Verified
+155,Chapter 2: Limits,Print-Page-155.mp3,1527.7,Verified
+156,Chapter 2: Limits,Print-Page-156.mp3,239.0,Verified
+157,Chapter 2: Limits,Print-Page-157.mp3,215.7,Verified
+158,Chapter 2: Limits,Print-Page-158.mp3,140.2,Verified
+159,Chapter 2: Limits,Print-Page-159.mp3,178.6,Verified
+160,Chapter 2: Limits,Print-Page-160.mp3,257.2,Verified
+161,Chapter 2: Limits,Print-Page-161.mp3,315.9,Verified
+162,Chapter 2: Limits,Print-Page-162.mp3,368.2,Verified
+163,Chapter 2: Limits,Print-Page-163.mp3,323.0,Verified
+164,Chapter 2: Limits,Print-Page-164.mp3,242.4,Verified
+165,Chapter 2: Limits,Print-Page-165.mp3,450.4,Verified
+166,Chapter 2: Limits,Print-Page-166.mp3,355.8,Verified
+167,Chapter 2: Limits,Print-Page-167.mp3,303.0,Verified
+168,Chapter 2: Limits,Print-Page-168.mp3,1626.5,Verified
+169,Chapter 2: Limits,Print-Page-169.mp3,432.4,Verified
+170,Chapter 2: Limits,Print-Page-170.mp3,217.4,Verified
+171,Chapter 2: Limits,Print-Page-171.mp3,373.0,Verified
+172,Chapter 2: Limits,Print-Page-172.mp3,206.4,Verified
+173,Chapter 2: Limits,Print-Page-173.mp3,361.6,Verified
+174,Chapter 2: Limits,Print-Page-174.mp3,173.8,Verified
+175,Chapter 2: Limits,Print-Page-175.mp3,374.0,Verified
+176,Chapter 2: Limits,Print-Page-176.mp3,364.9,Verified
+177,Chapter 2: Limits,Print-Page-177.mp3,369.5,Verified
+178,Chapter 2: Limits,Print-Page-178.mp3,407.5,Verified
+179,Chapter 2: Limits,Print-Page-179.mp3,68.3,Verified
+180,Chapter 2: Limits,Print-Page-180.mp3,385.1,Verified
+181,Chapter 2: Limits,Print-Page-181.mp3,212.9,Verified
+182,Chapter 2: Limits,Print-Page-182.mp3,560.0,Verified
+183,Chapter 2: Limits,Print-Page-183.mp3,318.9,Verified
+184,Chapter 2: Limits,Print-Page-184.mp3,403.3,Verified
+185,Chapter 2: Limits,Print-Page-185.mp3,288.7,Verified
+186,Chapter 2: Limits,Print-Page-186.mp3,1403.7,Verified
+187,Chapter 3: Derivatives,Print-Page-187.mp3,83.5,Verified
+188,Chapter 3: Derivatives,Print-Page-188.mp3,187.9,Verified
+189,Chapter 3: Derivatives,Print-Page-189.mp3,227.1,Verified
+190,Chapter 3: Derivatives,Print-Page-190.mp3,348.7,Verified
+191,Chapter 3: Derivatives,Print-Page-191.mp3,313.8,Verified
+192,Chapter 3: Derivatives,Print-Page-192.mp3,278.0,Verified
+193,Chapter 3: Derivatives,Print-Page-193.mp3,315.0,Verified
+194,Chapter 3: Derivatives,Print-Page-194.mp3,244.9,Verified
+195,Chapter 3: Derivatives,Print-Page-195.mp3,244.7,Verified
+196,Chapter 3: Derivatives,Print-Page-196.mp3,284.1,Verified
+197,Chapter 3: Derivatives,Print-Page-197.mp3,319.0,Verified
+198,Chapter 3: Derivatives,Print-Page-198.mp3,526.7,Verified
+199,Chapter 3: Derivatives,Print-Page-199.mp3,389.9,Verified
+200,Chapter 3: Derivatives,Print-Page-200.mp3,488.3,Verified
+201,Chapter 3: Derivatives,Print-Page-201.mp3,164.8,Verified
+202,Chapter 3: Derivatives,Print-Page-202.mp3,1339.5,Verified
+203,Chapter 3: Derivatives,Print-Page-203.mp3,311.6,Verified
+204,Chapter 3: Derivatives,Print-Page-204.mp3,301.9,Verified
+205,Chapter 3: Derivatives,Print-Page-205.mp3,368.0,Verified
+206,Chapter 3: Derivatives,Print-Page-206.mp3,268.9,Verified
+207,Chapter 3: Derivatives,Print-Page-207.mp3,196.2,Verified
+208,Chapter 3: Derivatives,Print-Page-208.mp3,413.2,Verified
+209,Chapter 3: Derivatives,Print-Page-209.mp3,301.0,Verified
+210,Chapter 3: Derivatives,Print-Page-210.mp3,274.2,Verified
+211,Chapter 3: Derivatives,Print-Page-211.mp3,408.6,Verified
+212,Chapter 3: Derivatives,Print-Page-212.mp3,305.6,Verified
+213,Chapter 3: Derivatives,Print-Page-213.mp3,402.8,Verified
+214,Chapter 3: Derivatives,Print-Page-214.mp3,276.9,Verified
+215,Chapter 3: Derivatives,Print-Page-215.mp3,166.2,Verified
+216,Chapter 3: Derivatives,Print-Page-216.mp3,1452.7,Verified
+217,Chapter 3: Derivatives,Print-Page-217.mp3,135.2,Verified
+218,Chapter 3: Derivatives,Print-Page-218.mp3,372.2,Verified
+219,Chapter 3: Derivatives,Print-Page-219.mp3,243.0,Verified
+220,Chapter 3: Derivatives,Print-Page-220.mp3,421.8,Verified
+221,Chapter 3: Derivatives,Print-Page-221.mp3,285.1,Verified
+222,Chapter 3: Derivatives,Print-Page-222.mp3,318.4,Verified
+223,Chapter 3: Derivatives,Print-Page-223.mp3,261.8,Verified
+224,Chapter 3: Derivatives,Print-Page-224.mp3,256.8,Verified
+225,Chapter 3: Derivatives,Print-Page-225.mp3,379.3,Verified
+226,Chapter 3: Derivatives,Print-Page-226.mp3,311.0,Verified
+227,Chapter 3: Derivatives,Print-Page-227.mp3,173.5,Verified
+228,Chapter 3: Derivatives,Print-Page-228.mp3,479.8,Verified
+229,Chapter 3: Derivatives,Print-Page-229.mp3,259.1,Verified
+230,Chapter 3: Derivatives,Print-Page-230.mp3,1194.0,Verified
+231,Chapter 3: Derivatives,Print-Page-231.mp3,301.4,Verified
+232,Chapter 3: Derivatives,Print-Page-232.mp3,214.0,Verified
+233,Chapter 3: Derivatives,Print-Page-233.mp3,272.0,Verified
+234,Chapter 3: Derivatives,Print-Page-234.mp3,296.0,Verified
+235,Chapter 3: Derivatives,Print-Page-235.mp3,382.3,Verified
+236,Chapter 3: Derivatives,Print-Page-236.mp3,242.6,Verified
+237,Chapter 3: Derivatives,Print-Page-237.mp3,262.5,Verified
+238,Chapter 3: Derivatives,Print-Page-238.mp3,192.5,Verified
+239,Chapter 3: Derivatives,Print-Page-239.mp3,98.4,Verified
+240,Chapter 3: Derivatives,Print-Page-240.mp3,192.2,Verified
+241,Chapter 3: Derivatives,Print-Page-241.mp3,1342.3,Verified
+242,Chapter 3: Derivatives,Print-Page-242.mp3,210.2,Verified
+243,Chapter 3: Derivatives,Print-Page-243.mp3,263.2,Verified
+244,Chapter 3: Derivatives,Print-Page-244.mp3,581.9,Verified
+245,Chapter 3: Derivatives,Print-Page-245.mp3,235.9,Verified
+246,Chapter 3: Derivatives,Print-Page-246.mp3,195.8,Verified
+247,Chapter 3: Derivatives,Print-Page-247.mp3,310.9,Verified
+248,Chapter 3: Derivatives,Print-Page-248.mp3,423.4,Verified
+249,Chapter 3: Derivatives,Print-Page-249.mp3,272.9,Verified
+250,Chapter 3: Derivatives,Print-Page-250.mp3,1211.7,Verified
+251,Chapter 3: Derivatives,Print-Page-251.mp3,298.4,Verified
+252,Chapter 3: Derivatives,Print-Page-252.mp3,258.8,Verified
+253,Chapter 3: Derivatives,Print-Page-253.mp3,292.6,Verified
+254,Chapter 3: Derivatives,Print-Page-254.mp3,354.7,Verified
+255,Chapter 3: Derivatives,Print-Page-255.mp3,292.7,Verified
+256,Chapter 3: Derivatives,Print-Page-256.mp3,272.1,Verified
+257,Chapter 3: Derivatives,Print-Page-257.mp3,395.6,Verified
+258,Chapter 3: Derivatives,Print-Page-258.mp3,408.8,Verified
+259,Chapter 3: Derivatives,Print-Page-259.mp3,1188.9,Verified
+260,Chapter 3: Derivatives,Print-Page-260.mp3,280.3,Verified
+261,Chapter 3: Derivatives,Print-Page-261.mp3,271.8,Verified
+262,Chapter 3: Derivatives,Print-Page-262.mp3,291.9,Verified
+263,Chapter 3: Derivatives,Print-Page-263.mp3,357.2,Verified
+264,Chapter 3: Derivatives,Print-Page-264.mp3,201.4,Verified
+265,Chapter 3: Derivatives,Print-Page-265.mp3,329.2,Verified
+266,Chapter 3: Derivatives,Print-Page-266.mp3,380.6,Verified
+267,Chapter 3: Derivatives,Print-Page-267.mp3,1042.2,Verified
+268,Chapter 3: Derivatives,Print-Page-268.mp3,201.8,Verified
+269,Chapter 3: Derivatives,Print-Page-269.mp3,118.5,Verified
+270,Chapter 3: Derivatives,Print-Page-270.mp3,233.2,Verified
+271,Chapter 3: Derivatives,Print-Page-271.mp3,368.8,Verified
+272,Chapter 3: Derivatives,Print-Page-272.mp3,132.7,Verified
+273,Chapter 3: Derivatives,Print-Page-273.mp3,191.5,Verified
+274,Chapter 3: Derivatives,Print-Page-274.mp3,307.4,Verified
+275,Chapter 3: Derivatives,Print-Page-275.mp3,925.5,Verified
+276,Chapter 3: Derivatives,Print-Page-276.mp3,480.4,Verified
+277,Chapter 3: Derivatives,Print-Page-277.mp3,646.6,Verified
+278,Chapter 3: Derivatives,Print-Page-278.mp3,284.2,Verified
+279,Chapter 3: Derivatives,Print-Page-279.mp3,218.1,Verified
+280,Chapter 3: Derivatives,Print-Page-280.mp3,205.2,Verified
+281,Chapter 3: Derivatives,Print-Page-281.mp3,258.8,Verified
+282,Chapter 3: Derivatives,Print-Page-282.mp3,255.8,Verified
+283,Chapter 3: Derivatives,Print-Page-283.mp3,418.8,Verified
+284,Chapter 3: Derivatives,Print-Page-284.mp3,428.4,Verified
+285,Chapter 3: Derivatives,Print-Page-285.mp3,150.2,Verified
+286,Chapter 3: Derivatives,Print-Page-286.mp3,240.2,Verified
+287,Chapter 3: Derivatives,Print-Page-287.mp3,23.4,Verified
+288,Chapter 3: Derivatives,Print-Page-288.mp3,378.7,Verified
+289,Chapter 3: Derivatives,Print-Page-289.mp3,270.8,Verified
+290,Chapter 3: Derivatives,Print-Page-290.mp3,120.1,Verified
+291,Chapter 3: Derivatives,Print-Page-291.mp3,286.1,Verified
+292,Chapter 3: Derivatives,Print-Page-292.mp3,253.4,Verified
+293,Chapter 3: Derivatives,Print-Page-293.mp3,1515.1,Verified
+295,Chapter 4: Applications of Derivatives,Print-Page-295.mp3,91.4,Verified
+296,Chapter 4: Applications of Derivatives,Print-Page-296.mp3,257.8,Verified
+297,Chapter 4: Applications of Derivatives,Print-Page-297.mp3,160.0,Verified
+298,Chapter 4: Applications of Derivatives,Print-Page-298.mp3,276.6,Verified
+299,Chapter 4: Applications of Derivatives,Print-Page-299.mp3,119.9,Verified
+300,Chapter 4: Applications of Derivatives,Print-Page-300.mp3,231.5,Verified
+301,Chapter 4: Applications of Derivatives,Print-Page-301.mp3,193.1,Verified
+302,Chapter 4: Applications of Derivatives,Print-Page-302.mp3,278.3,Verified
+303,Chapter 4: Applications of Derivatives,Print-Page-303.mp3,198.3,Verified
+304,Chapter 4: Applications of Derivatives,Print-Page-304.mp3,265.4,Verified
+305,Chapter 4: Applications of Derivatives,Print-Page-305.mp3,153.6,Verified
+306,Chapter 4: Applications of Derivatives,Print-Page-306.mp3,180.3,Verified
+307,Chapter 4: Applications of Derivatives,Print-Page-307.mp3,581.3,Verified
+308,Chapter 4: Applications of Derivatives,Print-Page-308.mp3,251.1,Verified
+309,Chapter 4: Applications of Derivatives,Print-Page-309.mp3,256.8,Verified
+310,Chapter 4: Applications of Derivatives,Print-Page-310.mp3,384.3,Verified
+311,Chapter 4: Applications of Derivatives,Print-Page-311.mp3,335.6,Verified
+312,Chapter 4: Applications of Derivatives,Print-Page-312.mp3,264.6,Verified
+313,Chapter 4: Applications of Derivatives,Print-Page-313.mp3,255.2,Verified
+314,Chapter 4: Applications of Derivatives,Print-Page-314.mp3,308.7,Verified
+315,Chapter 4: Applications of Derivatives,Print-Page-315.mp3,279.5,Verified
+316,Chapter 4: Applications of Derivatives,Print-Page-316.mp3,423.7,Verified
+317,Chapter 4: Applications of Derivatives,Print-Page-317.mp3,1018.2,Verified
+318,Chapter 4: Applications of Derivatives,Print-Page-318.mp3,155.7,Verified
+319,Chapter 4: Applications of Derivatives,Print-Page-319.mp3,140.2,Verified
+320,Chapter 4: Applications of Derivatives,Print-Page-320.mp3,398.1,Verified
+321,Chapter 4: Applications of Derivatives,Print-Page-321.mp3,293.1,Verified
+322,Chapter 4: Applications of Derivatives,Print-Page-322.mp3,408.0,Verified
+323,Chapter 4: Applications of Derivatives,Print-Page-323.mp3,467.6,Verified
+324,Chapter 4: Applications of Derivatives,Print-Page-324.mp3,122.5,Verified
+325,Chapter 4: Applications of Derivatives,Print-Page-325.mp3,287.3,Verified
+326,Chapter 4: Applications of Derivatives,Print-Page-326.mp3,345.3,Verified
+327,Chapter 4: Applications of Derivatives,Print-Page-327.mp3,250.8,Verified
+328,Chapter 4: Applications of Derivatives,Print-Page-328.mp3,265.4,Verified
+329,Chapter 4: Applications of Derivatives,Print-Page-329.mp3,1224.5,Verified
+330,Chapter 4: Applications of Derivatives,Print-Page-330.mp3,502.7,Verified
+331,Chapter 4: Applications of Derivatives,Print-Page-331.mp3,185.9,Verified
+332,Chapter 4: Applications of Derivatives,Print-Page-332.mp3,350.6,Verified
+333,Chapter 4: Applications of Derivatives,Print-Page-333.mp3,222.7,Verified
+334,Chapter 4: Applications of Derivatives,Print-Page-334.mp3,354.3,Verified
+335,Chapter 4: Applications of Derivatives,Print-Page-335.mp3,235.8,Verified
+336,Chapter 4: Applications of Derivatives,Print-Page-336.mp3,254.2,Verified
+337,Chapter 4: Applications of Derivatives,Print-Page-337.mp3,315.2,Verified
+338,Chapter 4: Applications of Derivatives,Print-Page-338.mp3,415.3,Verified
+339,Chapter 4: Applications of Derivatives,Print-Page-339.mp3,1015.6,Verified
+340,Chapter 4: Applications of Derivatives,Print-Page-340.mp3,141.9,Verified
+341,Chapter 4: Applications of Derivatives,Print-Page-341.mp3,155.6,Verified
+342,Chapter 4: Applications of Derivatives,Print-Page-342.mp3,329.0,Verified
+343,Chapter 4: Applications of Derivatives,Print-Page-343.mp3,362.9,Verified
+344,Chapter 4: Applications of Derivatives,Print-Page-344.mp3,69.7,Verified
+345,Chapter 4: Applications of Derivatives,Print-Page-345.mp3,146.8,Verified
+346,Chapter 4: Applications of Derivatives,Print-Page-346.mp3,227.4,Verified
+347,Chapter 4: Applications of Derivatives,Print-Page-347.mp3,43.3,Verified
+348,Chapter 4: Applications of Derivatives,Print-Page-348.mp3,403.9,Verified
+349,Chapter 4: Applications of Derivatives,Print-Page-349.mp3,482.8,Verified
+350,Chapter 4: Applications of Derivatives,Print-Page-350.mp3,226.7,Verified
+351,Chapter 4: Applications of Derivatives,Print-Page-351.mp3,251.0,Verified
+352,Chapter 4: Applications of Derivatives,Print-Page-352.mp3,301.1,Verified
+353,Chapter 4: Applications of Derivatives,Print-Page-353.mp3,471.6,Verified
+354,Chapter 4: Applications of Derivatives,Print-Page-354.mp3,2877.0,Verified
+355,Chapter 4: Applications of Derivatives,Print-Page-355.mp3,306.7,Verified
+356,Chapter 4: Applications of Derivatives,Print-Page-356.mp3,513.9,Verified
+357,Chapter 4: Applications of Derivatives,Print-Page-357.mp3,583.4,Verified
+358,Chapter 4: Applications of Derivatives,Print-Page-358.mp3,405.4,Verified
+359,Chapter 4: Applications of Derivatives,Print-Page-359.mp3,259.5,Verified
+360,Chapter 4: Applications of Derivatives,Print-Page-360.mp3,261.7,Verified
+361,Chapter 4: Applications of Derivatives,Print-Page-361.mp3,221.4,Verified
+362,Chapter 4: Applications of Derivatives,Print-Page-362.mp3,207.0,Verified
+363,Chapter 4: Applications of Derivatives,Print-Page-363.mp3,476.4,Verified
+364,Chapter 4: Applications of Derivatives,Print-Page-364.mp3,347.7,Verified
+365,Chapter 4: Applications of Derivatives,Print-Page-365.mp3,421.6,Verified
+366,Chapter 4: Applications of Derivatives,Print-Page-366.mp3,286.3,Verified
+367,Chapter 4: Applications of Derivatives,Print-Page-367.mp3,511.0,Verified
+368,Chapter 4: Applications of Derivatives,Print-Page-368.mp3,547.1,Verified
+369,Chapter 4: Applications of Derivatives,Print-Page-369.mp3,433.7,Verified
+370,Chapter 4: Applications of Derivatives,Print-Page-370.mp3,311.4,Verified
+371,Chapter 4: Applications of Derivatives,Print-Page-371.mp3,243.9,Verified
+372,Chapter 4: Applications of Derivatives,Print-Page-372.mp3,326.4,Verified
+373,Chapter 4: Applications of Derivatives,Print-Page-373.mp3,303.2,Verified
+374,Chapter 4: Applications of Derivatives,Print-Page-374.mp3,400.8,Verified
+375,Chapter 4: Applications of Derivatives,Print-Page-375.mp3,262.0,Verified
+376,Chapter 4: Applications of Derivatives,Print-Page-376.mp3,355.0,Verified
+377,Chapter 4: Applications of Derivatives,Print-Page-377.mp3,260.3,Verified
+378,Chapter 4: Applications of Derivatives,Print-Page-378.mp3,422.1,Verified
+379,Chapter 4: Applications of Derivatives,Print-Page-379.mp3,205.6,Verified
+380,Chapter 4: Applications of Derivatives,Print-Page-380.mp3,476.6,Verified
+381,Chapter 4: Applications of Derivatives,Print-Page-381.mp3,1196.2,Verified
+382,Chapter 4: Applications of Derivatives,Print-Page-382.mp3,303.5,Verified
+383,Chapter 4: Applications of Derivatives,Print-Page-383.mp3,276.4,Verified
+384,Chapter 4: Applications of Derivatives,Print-Page-384.mp3,224.6,Verified
+385,Chapter 4: Applications of Derivatives,Print-Page-385.mp3,240.4,Verified
+386,Chapter 4: Applications of Derivatives,Print-Page-386.mp3,338.8,Verified
+387,Chapter 4: Applications of Derivatives,Print-Page-387.mp3,223.6,Verified
+388,Chapter 4: Applications of Derivatives,Print-Page-388.mp3,402.3,Verified
+389,Chapter 4: Applications of Derivatives,Print-Page-389.mp3,323.0,Verified
+390,Chapter 4: Applications of Derivatives,Print-Page-390.mp3,243.0,Verified
+391,Chapter 4: Applications of Derivatives,Print-Page-391.mp3,208.9,Verified
+392,Chapter 4: Applications of Derivatives,Print-Page-392.mp3,194.0,Verified
+393,Chapter 4: Applications of Derivatives,Print-Page-393.mp3,236.1,Verified
+394,Chapter 4: Applications of Derivatives,Print-Page-394.mp3,827.2,Verified
+395,Chapter 4: Applications of Derivatives,Print-Page-395.mp3,352.1,Verified
+396,Chapter 4: Applications of Derivatives,Print-Page-396.mp3,339.0,Verified
+397,Chapter 4: Applications of Derivatives,Print-Page-397.mp3,255.4,Verified
+398,Chapter 4: Applications of Derivatives,Print-Page-398.mp3,225.2,Verified
+399,Chapter 4: Applications of Derivatives,Print-Page-399.mp3,178.1,Verified
+400,Chapter 4: Applications of Derivatives,Print-Page-400.mp3,450.3,Verified
+401,Chapter 4: Applications of Derivatives,Print-Page-401.mp3,363.8,Verified
+402,Chapter 4: Applications of Derivatives,Print-Page-402.mp3,346.5,Verified
+403,Chapter 4: Applications of Derivatives,Print-Page-403.mp3,325.0,Verified
+404,Chapter 4: Applications of Derivatives,Print-Page-404.mp3,329.4,Verified
+405,Chapter 4: Applications of Derivatives,Print-Page-405.mp3,339.2,Verified
+406,Chapter 4: Applications of Derivatives,Print-Page-406.mp3,302.1,Verified
+407,Chapter 4: Applications of Derivatives,Print-Page-407.mp3,361.8,Verified
+408,Chapter 4: Applications of Derivatives,Print-Page-408.mp3,936.4,Verified
+409,Chapter 4: Applications of Derivatives,Print-Page-409.mp3,265.2,Verified
+410,Chapter 4: Applications of Derivatives,Print-Page-410.mp3,213.7,Verified
+411,Chapter 4: Applications of Derivatives,Print-Page-411.mp3,446.4,Verified
+412,Chapter 4: Applications of Derivatives,Print-Page-412.mp3,352.9,Verified
+413,Chapter 4: Applications of Derivatives,Print-Page-413.mp3,232.4,Verified
+414,Chapter 4: Applications of Derivatives,Print-Page-414.mp3,481.3,Verified
+415,Chapter 4: Applications of Derivatives,Print-Page-415.mp3,507.6,Verified
+416,Chapter 4: Applications of Derivatives,Print-Page-416.mp3,129.2,Verified
+417,Chapter 4: Applications of Derivatives,Print-Page-417.mp3,569.6,Verified
+418,Chapter 4: Applications of Derivatives,Print-Page-418.mp3,318.8,Verified
+419,Chapter 4: Applications of Derivatives,Print-Page-419.mp3,1088.7,Verified
+420,Chapter 4: Applications of Derivatives,Print-Page-420.mp3,344.9,Verified
+421,Chapter 4: Applications of Derivatives,Print-Page-421.mp3,145.2,Verified
+422,Chapter 4: Applications of Derivatives,Print-Page-422.mp3,535.9,Verified
+423,Chapter 4: Applications of Derivatives,Print-Page-423.mp3,454.3,Verified
+424,Chapter 4: Applications of Derivatives,Print-Page-424.mp3,233.2,Verified
+425,Chapter 4: Applications of Derivatives,Print-Page-425.mp3,144.9,Verified
+426,Chapter 4: Applications of Derivatives,Print-Page-426.mp3,245.2,Verified
+427,Chapter 4: Applications of Derivatives,Print-Page-427.mp3,504.8,Verified
+428,Chapter 4: Applications of Derivatives,Print-Page-428.mp3,177.9,Verified
+429,Chapter 4: Applications of Derivatives,Print-Page-429.mp3,376.1,Verified
+430,Chapter 4: Applications of Derivatives,Print-Page-430.mp3,2070.0,Verified
+431,Chapter 4: Applications of Derivatives,Print-Page-431.mp3,578.5,Verified
+432,Chapter 4: Applications of Derivatives,Print-Page-432.mp3,299.9,Verified
+433,Chapter 4: Applications of Derivatives,Print-Page-433.mp3,412.8,Verified
+434,Chapter 4: Applications of Derivatives,Print-Page-434.mp3,66.5,Verified
+435,Chapter 4: Applications of Derivatives,Print-Page-435.mp3,541.8,Verified
+437,Chapter 5: Integration,Print-Page-437.mp3,26.8,Verified
+438,Chapter 5: Integration,Print-Page-438.mp3,369.9,Verified
+439,Chapter 5: Integration,Print-Page-439.mp3,222.6,Verified
+440,Chapter 5: Integration,Print-Page-440.mp3,225.4,Verified
+441,Chapter 5: Integration,Print-Page-441.mp3,160.9,Verified
+442,Chapter 5: Integration,Print-Page-442.mp3,281.9,Verified
+443,Chapter 5: Integration,Print-Page-443.mp3,187.0,Verified
+444,Chapter 5: Integration,Print-Page-444.mp3,435.5,Verified
+445,Chapter 5: Integration,Print-Page-445.mp3,424.9,Verified
+446,Chapter 5: Integration,Print-Page-446.mp3,234.0,Verified
+447,Chapter 5: Integration,Print-Page-447.mp3,278.7,Verified
+448,Chapter 5: Integration,Print-Page-448.mp3,287.6,Verified
+449,Chapter 5: Integration,Print-Page-449.mp3,438.1,Verified
+450,Chapter 5: Integration,Print-Page-450.mp3,487.6,Verified
+451,Chapter 5: Integration,Print-Page-451.mp3,338.8,Verified
+452,Chapter 5: Integration,Print-Page-452.mp3,308.1,Verified
+453,Chapter 5: Integration,Print-Page-453.mp3,169.3,Verified
+454,Chapter 5: Integration,Print-Page-454.mp3,237.0,Verified
+455,Chapter 5: Integration,Print-Page-455.mp3,1878.0,Verified
+456,Chapter 5: Integration,Print-Page-456.mp3,322.7,Verified
+457,Chapter 5: Integration,Print-Page-457.mp3,265.4,Verified
+458,Chapter 5: Integration,Print-Page-458.mp3,222.7,Verified
+459,Chapter 5: Integration,Print-Page-459.mp3,198.6,Verified
+460,Chapter 5: Integration,Print-Page-460.mp3,207.6,Verified
+461,Chapter 5: Integration,Print-Page-461.mp3,170.4,Verified
+462,Chapter 5: Integration,Print-Page-462.mp3,193.2,Verified
+463,Chapter 5: Integration,Print-Page-463.mp3,299.0,Verified
+464,Chapter 5: Integration,Print-Page-464.mp3,111.1,Verified
+465,Chapter 5: Integration,Print-Page-465.mp3,323.2,Verified
+466,Chapter 5: Integration,Print-Page-466.mp3,261.6,Verified
+467,Chapter 5: Integration,Print-Page-467.mp3,259.8,Verified
+468,Chapter 5: Integration,Print-Page-468.mp3,487.5,Verified
+469,Chapter 5: Integration,Print-Page-469.mp3,492.1,Verified
+470,Chapter 5: Integration,Print-Page-470.mp3,496.9,Verified
+471,Chapter 5: Integration,Print-Page-471.mp3,374.8,Verified
+472,Chapter 5: Integration,Print-Page-472.mp3,2208.1,Verified
+473,Chapter 5: Integration,Print-Page-473.mp3,253.5,Verified
+474,Chapter 5: Integration,Print-Page-474.mp3,286.7,Verified
+475,Chapter 5: Integration,Print-Page-475.mp3,252.4,Verified
+476,Chapter 5: Integration,Print-Page-476.mp3,252.0,Verified
+477,Chapter 5: Integration,Print-Page-477.mp3,269.0,Verified
+478,Chapter 5: Integration,Print-Page-478.mp3,254.0,Verified
+479,Chapter 5: Integration,Print-Page-479.mp3,186.0,Verified
+480,Chapter 5: Integration,Print-Page-480.mp3,164.4,Verified
+481,Chapter 5: Integration,Print-Page-481.mp3,301.9,Verified
+482,Chapter 5: Integration,Print-Page-482.mp3,179.5,Verified
+483,Chapter 5: Integration,Print-Page-483.mp3,307.0,Verified
+484,Chapter 5: Integration,Print-Page-484.mp3,355.2,Verified
+485,Chapter 5: Integration,Print-Page-485.mp3,344.8,Verified
+486,Chapter 5: Integration,Print-Page-486.mp3,137.7,Verified
+487,Chapter 5: Integration,Print-Page-487.mp3,258.4,Verified
+488,Chapter 5: Integration,Print-Page-488.mp3,1642.2,Verified
+489,Chapter 5: Integration,Print-Page-489.mp3,189.1,Verified
+490,Chapter 5: Integration,Print-Page-490.mp3,138.2,Verified
+491,Chapter 5: Integration,Print-Page-491.mp3,224.2,Verified
+492,Chapter 5: Integration,Print-Page-492.mp3,151.0,Verified
+493,Chapter 5: Integration,Print-Page-493.mp3,345.3,Verified
+494,Chapter 5: Integration,Print-Page-494.mp3,201.2,Verified
+495,Chapter 5: Integration,Print-Page-495.mp3,383.5,Verified
+496,Chapter 5: Integration,Print-Page-496.mp3,229.3,Verified
+497,Chapter 5: Integration,Print-Page-497.mp3,160.3,Verified
+498,Chapter 5: Integration,Print-Page-498.mp3,210.2,Verified
+499,Chapter 5: Integration,Print-Page-499.mp3,237.0,Verified
+500,Chapter 5: Integration,Print-Page-500.mp3,293.6,Verified
+501,Chapter 5: Integration,Print-Page-501.mp3,242.0,Verified
+502,Chapter 5: Integration,Print-Page-502.mp3,262.0,Verified
+503,Chapter 5: Integration,Print-Page-503.mp3,169.6,Verified
+504,Chapter 5: Integration,Print-Page-504.mp3,70.6,Verified
+505,Chapter 5: Integration,Print-Page-505.mp3,185.0,Verified
+506,Chapter 5: Integration,Print-Page-506.mp3,1724.3,Verified
+507,Chapter 5: Integration,Print-Page-507.mp3,189.6,Verified
+508,Chapter 5: Integration,Print-Page-508.mp3,210.1,Verified
+509,Chapter 5: Integration,Print-Page-509.mp3,243.4,Verified
+510,Chapter 5: Integration,Print-Page-510.mp3,235.8,Verified
+511,Chapter 5: Integration,Print-Page-511.mp3,212.6,Verified
+512,Chapter 5: Integration,Print-Page-512.mp3,246.2,Verified
+513,Chapter 5: Integration,Print-Page-513.mp3,522.7,Verified
+514,Chapter 5: Integration,Print-Page-514.mp3,391.4,Verified
+515,Chapter 5: Integration,Print-Page-515.mp3,1696.7,Verified
+516,Chapter 5: Integration,Print-Page-516.mp3,308.4,Verified
+517,Chapter 5: Integration,Print-Page-517.mp3,294.0,Verified
+518,Chapter 5: Integration,Print-Page-518.mp3,226.2,Verified
+519,Chapter 5: Integration,Print-Page-519.mp3,304.6,Verified
+520,Chapter 5: Integration,Print-Page-520.mp3,238.9,Verified
+521,Chapter 5: Integration,Print-Page-521.mp3,219.0,Verified
+522,Chapter 5: Integration,Print-Page-522.mp3,260.0,Verified
+523,Chapter 5: Integration,Print-Page-523.mp3,300.8,Verified
+524,Chapter 5: Integration,Print-Page-524.mp3,422.5,Verified
+525,Chapter 5: Integration,Print-Page-525.mp3,366.6,Verified
+526,Chapter 5: Integration,Print-Page-526.mp3,1527.9,Verified
+527,Chapter 5: Integration,Print-Page-527.mp3,222.0,Verified
+528,Chapter 5: Integration,Print-Page-528.mp3,187.5,Verified
+529,Chapter 5: Integration,Print-Page-529.mp3,353.6,Verified
+530,Chapter 5: Integration,Print-Page-530.mp3,382.2,Verified
+531,Chapter 5: Integration,Print-Page-531.mp3,378.8,Verified
+532,Chapter 5: Integration,Print-Page-532.mp3,54.9,Verified
+533,Chapter 5: Integration,Print-Page-533.mp3,285.9,Verified
+534,Chapter 5: Integration,Print-Page-534.mp3,45.8,Verified
+535,Chapter 5: Integration,Print-Page-535.mp3,42.8,Verified
+536,Chapter 5: Integration,Print-Page-536.mp3,287.5,Verified
+537,Chapter 5: Integration,Print-Page-537.mp3,289.3,Verified
+538,Chapter 5: Integration,Print-Page-538.mp3,1639.0,Verified
+539,Chapter 6: Applications of Integration,Print-Page-539.mp3,85.1,Verified
+540,Chapter 6: Applications of Integration,Print-Page-540.mp3,348.5,Verified
+541,Chapter 6: Applications of Integration,Print-Page-541.mp3,313.9,Verified
+542,Chapter 6: Applications of Integration,Print-Page-542.mp3,370.5,Verified
+543,Chapter 6: Applications of Integration,Print-Page-543.mp3,144.4,Verified
+544,Chapter 6: Applications of Integration,Print-Page-544.mp3,376.9,Verified
+545,Chapter 6: Applications of Integration,Print-Page-545.mp3,272.4,Verified
+546,Chapter 6: Applications of Integration,Print-Page-546.mp3,281.3,Verified
+547,Chapter 6: Applications of Integration,Print-Page-547.mp3,429.1,Verified
+548,Chapter 6: Applications of Integration,Print-Page-548.mp3,315.6,Verified
+549,Chapter 6: Applications of Integration,Print-Page-549.mp3,417.8,Verified
+550,Chapter 6: Applications of Integration,Print-Page-550.mp3,262.3,Verified
+551,Chapter 6: Applications of Integration,Print-Page-551.mp3,1165.7,Verified
+552,Chapter 6: Applications of Integration,Print-Page-552.mp3,180.0,Verified
+553,Chapter 6: Applications of Integration,Print-Page-553.mp3,228.8,Verified
+554,Chapter 6: Applications of Integration,Print-Page-554.mp3,205.4,Verified
+555,Chapter 6: Applications of Integration,Print-Page-555.mp3,80.5,Verified
+556,Chapter 6: Applications of Integration,Print-Page-556.mp3,284.0,Verified
+557,Chapter 6: Applications of Integration,Print-Page-557.mp3,123.2,Verified
+558,Chapter 6: Applications of Integration,Print-Page-558.mp3,146.8,Verified
+559,Chapter 6: Applications of Integration,Print-Page-559.mp3,229.8,Verified
+560,Chapter 6: Applications of Integration,Print-Page-560.mp3,195.5,Verified
+561,Chapter 6: Applications of Integration,Print-Page-561.mp3,218.2,Verified
+562,Chapter 6: Applications of Integration,Print-Page-562.mp3,189.8,Verified
+563,Chapter 6: Applications of Integration,Print-Page-563.mp3,253.0,Verified
+564,Chapter 6: Applications of Integration,Print-Page-564.mp3,314.1,Verified
+565,Chapter 6: Applications of Integration,Print-Page-565.mp3,141.0,Verified
+566,Chapter 6: Applications of Integration,Print-Page-566.mp3,455.4,Verified
+567,Chapter 6: Applications of Integration,Print-Page-567.mp3,56.8,Verified
+568,Chapter 6: Applications of Integration,Print-Page-568.mp3,82.4,Verified
+569,Chapter 6: Applications of Integration,Print-Page-569.mp3,1605.2,Verified
+570,Chapter 6: Applications of Integration,Print-Page-570.mp3,151.0,Verified
+571,Chapter 6: Applications of Integration,Print-Page-571.mp3,222.1,Verified
+572,Chapter 6: Applications of Integration,Print-Page-572.mp3,291.8,Verified
+573,Chapter 6: Applications of Integration,Print-Page-573.mp3,209.0,Verified
+574,Chapter 6: Applications of Integration,Print-Page-574.mp3,290.2,Verified
+575,Chapter 6: Applications of Integration,Print-Page-575.mp3,164.9,Verified
+576,Chapter 6: Applications of Integration,Print-Page-576.mp3,344.6,Verified
+577,Chapter 6: Applications of Integration,Print-Page-577.mp3,171.2,Verified
+578,Chapter 6: Applications of Integration,Print-Page-578.mp3,126.3,Verified
+579,Chapter 6: Applications of Integration,Print-Page-579.mp3,247.4,Verified
+580,Chapter 6: Applications of Integration,Print-Page-580.mp3,493.4,Verified
+581,Chapter 6: Applications of Integration,Print-Page-581.mp3,1089.8,Verified
+582,Chapter 6: Applications of Integration,Print-Page-582.mp3,269.9,Verified
+583,Chapter 6: Applications of Integration,Print-Page-583.mp3,277.8,Verified
+584,Chapter 6: Applications of Integration,Print-Page-584.mp3,256.1,Verified
+585,Chapter 6: Applications of Integration,Print-Page-585.mp3,261.0,Verified
+586,Chapter 6: Applications of Integration,Print-Page-586.mp3,193.6,Verified
+587,Chapter 6: Applications of Integration,Print-Page-587.mp3,163.9,Verified
+588,Chapter 6: Applications of Integration,Print-Page-588.mp3,224.5,Verified
+589,Chapter 6: Applications of Integration,Print-Page-589.mp3,255.0,Verified
+590,Chapter 6: Applications of Integration,Print-Page-590.mp3,248.4,Verified
+591,Chapter 6: Applications of Integration,Print-Page-591.mp3,349.9,Verified
+592,Chapter 6: Applications of Integration,Print-Page-592.mp3,413.4,Verified
+593,Chapter 6: Applications of Integration,Print-Page-593.mp3,186.6,Verified
+594,Chapter 6: Applications of Integration,Print-Page-594.mp3,1182.4,Verified
+595,Chapter 6: Applications of Integration,Print-Page-595.mp3,276.4,Verified
+596,Chapter 6: Applications of Integration,Print-Page-596.mp3,321.5,Verified
+597,Chapter 6: Applications of Integration,Print-Page-597.mp3,256.2,Verified
+598,Chapter 6: Applications of Integration,Print-Page-598.mp3,276.0,Verified
+599,Chapter 6: Applications of Integration,Print-Page-599.mp3,210.1,Verified
+600,Chapter 6: Applications of Integration,Print-Page-600.mp3,284.8,Verified
+601,Chapter 6: Applications of Integration,Print-Page-601.mp3,124.7,Verified
+602,Chapter 6: Applications of Integration,Print-Page-602.mp3,158.8,Verified
+603,Chapter 6: Applications of Integration,Print-Page-603.mp3,290.8,Verified
+604,Chapter 6: Applications of Integration,Print-Page-604.mp3,246.0,Verified
+605,Chapter 6: Applications of Integration,Print-Page-605.mp3,270.8,Verified
+606,Chapter 6: Applications of Integration,Print-Page-606.mp3,143.5,Verified
+607,Chapter 6: Applications of Integration,Print-Page-607.mp3,186.3,Verified
+608,Chapter 6: Applications of Integration,Print-Page-608.mp3,388.5,Verified
+609,Chapter 6: Applications of Integration,Print-Page-609.mp3,272.8,Verified
+610,Chapter 6: Applications of Integration,Print-Page-610.mp3,944.4,Verified
+611,Chapter 6: Applications of Integration,Print-Page-611.mp3,296.8,Verified
+612,Chapter 6: Applications of Integration,Print-Page-612.mp3,241.8,Verified
+613,Chapter 6: Applications of Integration,Print-Page-613.mp3,278.1,Verified
+614,Chapter 6: Applications of Integration,Print-Page-614.mp3,208.2,Verified
+615,Chapter 6: Applications of Integration,Print-Page-615.mp3,338.0,Verified
+616,Chapter 6: Applications of Integration,Print-Page-616.mp3,289.8,Verified
+617,Chapter 6: Applications of Integration,Print-Page-617.mp3,217.0,Verified
+618,Chapter 6: Applications of Integration,Print-Page-618.mp3,224.9,Verified
+619,Chapter 6: Applications of Integration,Print-Page-619.mp3,454.0,Verified
+620,Chapter 6: Applications of Integration,Print-Page-620.mp3,260.8,Verified
+621,Chapter 6: Applications of Integration,Print-Page-621.mp3,162.5,Verified
+622,Chapter 6: Applications of Integration,Print-Page-622.mp3,213.2,Verified
+623,Chapter 6: Applications of Integration,Print-Page-623.mp3,153.4,Verified
+624,Chapter 6: Applications of Integration,Print-Page-624.mp3,530.2,Verified
+625,Chapter 6: Applications of Integration,Print-Page-625.mp3,287.8,Verified
+626,Chapter 6: Applications of Integration,Print-Page-626.mp3,1092.5,Verified
+627,Chapter 6: Applications of Integration,Print-Page-627.mp3,194.2,Verified
+628,Chapter 6: Applications of Integration,Print-Page-628.mp3,261.8,Verified
+629,Chapter 6: Applications of Integration,Print-Page-629.mp3,184.2,Verified
+630,Chapter 6: Applications of Integration,Print-Page-630.mp3,252.3,Verified
+631,Chapter 6: Applications of Integration,Print-Page-631.mp3,208.2,Verified
+632,Chapter 6: Applications of Integration,Print-Page-632.mp3,207.4,Verified
+633,Chapter 6: Applications of Integration,Print-Page-633.mp3,290.7,Verified
+634,Chapter 6: Applications of Integration,Print-Page-634.mp3,221.2,Verified
+635,Chapter 6: Applications of Integration,Print-Page-635.mp3,429.0,Verified
+636,Chapter 6: Applications of Integration,Print-Page-636.mp3,1140.3,Verified
+637,Chapter 6: Applications of Integration,Print-Page-637.mp3,152.4,Verified
+638,Chapter 6: Applications of Integration,Print-Page-638.mp3,311.6,Verified
+639,Chapter 6: Applications of Integration,Print-Page-639.mp3,275.2,Verified
+640,Chapter 6: Applications of Integration,Print-Page-640.mp3,276.3,Verified
+641,Chapter 6: Applications of Integration,Print-Page-641.mp3,323.6,Verified
+642,Chapter 6: Applications of Integration,Print-Page-642.mp3,179.4,Verified
+643,Chapter 6: Applications of Integration,Print-Page-643.mp3,326.5,Verified
+644,Chapter 6: Applications of Integration,Print-Page-644.mp3,224.0,Verified
+645,Chapter 6: Applications of Integration,Print-Page-645.mp3,220.0,Verified
+646,Chapter 6: Applications of Integration,Print-Page-646.mp3,916.7,Verified
+647,Chapter 6: Applications of Integration,Print-Page-647.mp3,142.2,Verified
+648,Chapter 6: Applications of Integration,Print-Page-648.mp3,285.9,Verified
+649,Chapter 6: Applications of Integration,Print-Page-649.mp3,213.2,Verified
+650,Chapter 6: Applications of Integration,Print-Page-650.mp3,160.8,Verified
+651,Chapter 6: Applications of Integration,Print-Page-651.mp3,329.0,Verified
+652,Chapter 6: Applications of Integration,Print-Page-652.mp3,153.6,Verified
+653,Chapter 6: Applications of Integration,Print-Page-653.mp3,140.1,Verified
+654,Chapter 6: Applications of Integration,Print-Page-654.mp3,349.6,Verified
+655,Chapter 6: Applications of Integration,Print-Page-655.mp3,344.7,Verified
+656,Chapter 6: Applications of Integration,Print-Page-656.mp3,476.6,Verified
+657,Chapter 6: Applications of Integration,Print-Page-657.mp3,348.8,Verified
+658,Chapter 6: Applications of Integration,Print-Page-658.mp3,208.3,Verified
+659,Chapter 6: Applications of Integration,Print-Page-659.mp3,27.3,Verified
+660,Chapter 6: Applications of Integration,Print-Page-660.mp3,24.7,Verified
+661,Chapter 6: Applications of Integration,Print-Page-661.mp3,338.6,Verified
+662,Chapter 6: Applications of Integration,Print-Page-662.mp3,122.8,Verified
+663,Chapter 6: Applications of Integration,Print-Page-663.mp3,1975.1,Verified
+665,Appendices A–C,Print-Page-665.mp3,237.0,Verified
+666,Appendices A–C,Print-Page-666.mp3,430.4,Verified
+667,Appendices A–C,Print-Page-667.mp3,345.0,Verified
+668,Appendices A–C,Print-Page-668.mp3,502.0,Verified
+669,Appendices A–C,Print-Page-669.mp3,549.2,Verified
+670,Appendices A–C,Print-Page-670.mp3,290.7,Verified
+671,Appendices A–C,Print-Page-671.mp3,298.6,Verified
+672,Appendices A–C,Print-Page-672.mp3,184.0,Verified
+673,Appendices A–C,Print-Page-673.mp3,334.3,Verified
+674,Appendices A–C,Print-Page-674.mp3,304.6,Verified
+675,Appendices A–C,Print-Page-675.mp3,432.0,Verified

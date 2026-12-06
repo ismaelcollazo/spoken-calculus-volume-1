@@ -1,0 +1,974 @@
+=====================================================================
+CALCULUS VOLUME 1 — SPOKEN EDITION (ACCESSIBLE TEXT EDITION)
+OpenStax Calculus Volume 1
+=====================================================================
+
+Title: Calculus Volume 1
+Publisher: OpenStax, Rice University.
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International (CC BY-NC-SA 4.0). Attribution: OpenStax, Rice University.
+This spoken edition is a derivative accessibility conversion of the
+OpenStax text, produced to a zero-error standard: every equation is
+spoken in words first, with the compact notation in parentheses after
+it; exercise statements and answers are separated; every
+function-backed graph carries a verified graph reading in place, and
+a verified recording of that reading is delivered with this edition.
+
+PROVENANCE. This edition was assembled on November 24, 2026 from
+the six chapter editions and the front- and back-matter editions,
+each of which had been independently re-checked and confirmed at
+zero errors. Assembly does not edit the chapter text: the six
+chapter editions and the Preface and Appendices are carried word for
+word, with ONE named exception — a footnote added at Section 2.1
+Exercise 13's answer site in Chapter 2, disclosing the publisher
+source defect at that answer (the correct value −1.0010000 is printed
+there), matching the in-place disclosure pattern used at Chapter 2's
+Exercise 154. That footnote is marked as an edition note where it
+stands.
+
+DISCLOSURE PREAMBLE (gathered from the chapters' disclosure
+sections; each chapter's full disclosure section is carried at that
+chapter's end, and the back matter's at the end of this book — where
+a summary below and a chapter's own section differ in wording, the
+chapter's section governs).
+
+What is carried. The whole book: Preface; Chapters 1–6 in full
+(learning objectives, theorems, definitions, strategies, worked
+examples with every printed step, checkpoints with their hints,
+tables row by row, Key Concepts and Key Equations in full,
+glossaries in full, all section exercises and chapter review
+exercises, with answers separated from statements); Appendices A
+(Table of Integrals, 115 entries), B (Table of Derivatives, 36
+entries) and C (Review of Pre-Calculus). Odd-numbered answers and
+checkpoint answers are the book's published answers, cross-checked
+against the printed Answer Key (a copy verified as the publisher's
+genuine file) wherever the printed text preserves the mathematics,
+with the publisher's source primary where it does not. Even-numbered
+answers are not published in the book; they were computed for this
+edition (by exact and numerical methods, each method validated
+against neighboring published answers) and are marked "(computed)".
+Derivation- and proof-type exercises for which the book publishes no
+answer carry a supplied, verified derivation, marked as such — never
+presented as the book's.
+
+Figures. This is a text edition: printed figures are not reproduced
+as images. Every function- or data-backed figure (110 in the book)
+carries its graph reading in place — worked out from the function or
+data behind the graph and checked against independent analytic
+checks — and is also delivered as a verified recording, one file per
+figure, each opening with the figure's spoken designation.
+Multi-panel figures are described panel by panel from the caption
+and the publisher's own description. Schematic and picture-only
+figures are described in words from the same sources, with this
+limit disclosed: a graph can be read in this way only when it is
+backed by a function or by data, not from a freehand schematic
+drawing. No figure description was fabricated.
+
+Printed-graph exercises. Exercises that turn on a printed graph
+existing only as an image were closed by describe-and-derive: a faithful spoken description stands at the exercise so
+it can be attempted from the description alone, the answer is
+derived from that description and marked "(derived from the
+printed graph)", and an independent auditor read each such graph
+blind first. Where a publisher image description attached to such
+an exercise is itself wrong or mismatched (Chapter 1 Exercise 30;
+Chapter 2 Exercise 154; Chapter 5 Exercises 38, 42, 240, 244 and
+the 250/251 pair), the defect is disclosed in place and the answer
+follows the printed graph or the table's own row, never the
+defective description.
+
+Source defects found are disclosed in place, never silently fixed:
+among them Appendix A entry 103's stray u (flagged at the entry),
+the Appendix C summary's "Raidians" misspelling (carried verbatim
+as the publisher's; the table's own heading reads "Radians"), and
+the Chapter 2 Exercise 13 key garble footnoted at its answer site
+in this assembled edition.
+
+What could not be transferred, and why. (1) Figure image files are
+not part of the publisher's source files; figures are carried as words — the
+graph reading, the caption, and the publisher's description.
+(2) The book's printed Answer Key and table of contents exist only
+in the PDF and are not converted as content: the Answer Key is a
+key, not content — the chapter editions used it as their
+cross-check mirror — and the answers themselves are carried in
+full at each section's answers part. (3) Interactive web applets
+and external links named in the book are named in place, with
+their addresses, but cannot be transferred into a spoken text
+edition. (4) Named gaps that are the book's own, disclosed in
+place: Sections 3.5 and 3.7, Sections 5.6 and 5.7, and Sections
+6.1 and 6.7 have no glossary in any source (the publisher's source, printed Key
+Terms, and publisher's web views all checked); no terms were invented
+for them. (5) Mathematics rendering: expressions are given twice —
+words first, then compact notation; the compact form follows the
+book's source notation closely and can contain artifacts of that
+notation; the words form is the reading of record. One disclosed
+rendering wart stands in Appendix A entry 108, second case (see
+the back-matter disclosure at the end of this book).
+
+=====================================================================
+=====================================================================
+A NOTE ON THIS EDITION — PRINT-PAGE MARKERS AND PAGE AUDIO
+=====================================================================
+
+This edition was re-assembled on November 25, 2026 from the same
+chapter editions named above, to add two things that did not exist
+when the book was first completed on November 24, 2026: the
+print-page markers and the per-page recordings described below. No
+previously checked content was changed: removing the inserted marker
+lines from every chapter reproduces its earlier text exactly.
+
+PRINT-PAGE MARKERS AND PAGE INDEX. A spoken marker "Print page N."
+stands in the text at the point where printed page N's content
+begins, for every carried print page (folios 1-676). Six printed
+pages carry no marker because they carry no content: folios 6, 104,
+294, 436, 664 and 676 are blank or footer-only pages in print; their
+omission is stated here, never silent. The printed Answer Key
+(folios 677-758) and Index (folios 759-761) are not carried by this
+edition and carry no markers, as disclosed in the preamble above.
+Where a print page begins mid-paragraph, its marker stands at that
+paragraph's head. A few markers stand out of numerical order where
+this edition's own block order differs from print order (the
+chapter-review junctions in Chapters 1, 2, 3, 5 and 6, and folio 435
+in Chapter 4); each stands at its true content and each case is
+disclosed in its chapter. One further case: the Preface's
+author-list blocks (the content of print pages 4 and 5) are carried
+at the head of the Appendices segment, exactly as the book was first
+assembled, and their markers stand there with them.
+
+PAGE INDEX (print page — the section or apparatus under which the
+page's content stands in this edition):
+
+Print page 1 — FRONT MATTER — PREFACE (Welcome to Calculus Volume 1; About OpenStax)
+Print page 2 — ABOUT CALCULUS VOLUME 1: COVERAGE AND SCOPE (chapter lists, Volumes 1-3)
+Print page 3 — ANSWERS TO QUESTIONS IN THE BOOK (then Additional Resources)
+Print page 4 — ABOUT THE AUTHORS: SENIOR CONTRIBUTING AUTHORS (Strang biography, continued; Contributing Authors; Reviewers begin)
+Print page 5 — ABOUT THE AUTHORS: REVIEWERS (list tail)
+Print page 6 — (blank page in print — no content carried)
+Print page 7 — CHAPTER 1 INTRODUCTION — FUNCTIONS AND GRAPHS
+Print page 8 — CHAPTER 1 INTRODUCTION — FUNCTIONS AND GRAPHS
+Print page 9 — FUNCTIONS
+Print page 10 — FUNCTIONS
+Print page 11 — FUNCTIONS
+Print page 12 — FUNCTIONS
+Print page 13 — TABLES
+Print page 14 — GRAPHS
+Print page 15 — ALGEBRAIC FORMULAS
+Print page 16 — ALGEBRAIC FORMULAS
+Print page 17 — ALGEBRAIC FORMULAS
+Print page 18 — ALGEBRAIC FORMULAS
+Print page 19 — COMBINING FUNCTIONS WITH MATHEMATICAL OPERATORS
+Print page 20 — FUNCTION COMPOSITION
+Print page 21 — FUNCTION COMPOSITION
+Print page 22 — FUNCTION COMPOSITION
+Print page 23 — SYMMETRY OF FUNCTIONS
+Print page 24 — SYMMETRY OF FUNCTIONS
+Print page 25 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 26 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 27 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 28 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 29 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 30 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 31 — LINEAR FUNCTIONS AND SLOPE
+Print page 32 — LINEAR FUNCTIONS AND SLOPE
+Print page 33 — LINEAR FUNCTIONS AND SLOPE
+Print page 34 — LINEAR FUNCTIONS AND SLOPE
+Print page 35 — POWER FUNCTIONS
+Print page 36 — BEHAVIOR AT INFINITY
+Print page 37 — ZEROS OF POLYNOMIAL FUNCTIONS
+Print page 38 — ZEROS OF POLYNOMIAL FUNCTIONS
+Print page 39 — MATHEMATICAL MODELS
+Print page 40 — MATHEMATICAL MODELS
+Print page 41 — ALGEBRAIC FUNCTIONS
+Print page 42 — ALGEBRAIC FUNCTIONS
+Print page 43 — ALGEBRAIC FUNCTIONS
+Print page 44 — PIECEWISE-DEFINED FUNCTIONS
+Print page 45 — PIECEWISE-DEFINED FUNCTIONS
+Print page 46 — TRANSFORMATIONS OF FUNCTIONS
+Print page 47 — TRANSFORMATIONS OF FUNCTIONS
+Print page 48 — TRANSFORMATIONS OF FUNCTIONS
+Print page 49 — TRANSFORMATIONS OF FUNCTIONS
+Print page 50 — TRANSFORMATIONS OF FUNCTIONS
+Print page 51 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 52 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 53 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 54 — RADIAN MEASURE
+Print page 55 — THE SIX BASIC TRIGONOMETRIC FUNCTIONS
+Print page 56 — THE SIX BASIC TRIGONOMETRIC FUNCTIONS
+Print page 57 — THE SIX BASIC TRIGONOMETRIC FUNCTIONS
+Print page 58 — THE SIX BASIC TRIGONOMETRIC FUNCTIONS
+Print page 59 — TRIGONOMETRIC IDENTITIES
+Print page 60 — TRIGONOMETRIC IDENTITIES
+Print page 61 — GRAPHS AND PERIODS OF THE TRIGONOMETRIC FUNCTIONS
+Print page 62 — GRAPHS AND PERIODS OF THE TRIGONOMETRIC FUNCTIONS
+Print page 63 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 64 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 65 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 66 — EXISTENCE OF AN INVERSE FUNCTION
+Print page 67 — EXISTENCE OF AN INVERSE FUNCTION
+Print page 68 — EXISTENCE OF AN INVERSE FUNCTION
+Print page 69 — EXISTENCE OF AN INVERSE FUNCTION
+Print page 70 — GRAPHING INVERSE FUNCTIONS
+Print page 71 — GRAPHING INVERSE FUNCTIONS
+Print page 72 — RESTRICTING DOMAINS
+Print page 73 — INVERSE TRIGONOMETRIC FUNCTIONS
+Print page 74 — INVERSE TRIGONOMETRIC FUNCTIONS
+Print page 75 — INVERSE TRIGONOMETRIC FUNCTIONS
+Print page 76 — INVERSE TRIGONOMETRIC FUNCTIONS
+Print page 77 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 78 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 79 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 80 — ANSWERS — SECTION 1.4 — INVERSE FUNCTIONS (separated from the statements)
+Print page 81 — EXPONENTIAL FUNCTIONS
+Print page 82 — EVALUATING EXPONENTIAL FUNCTIONS
+Print page 83 — GRAPHING EXPONENTIAL FUNCTIONS
+Print page 84 — THE NUMBER E
+Print page 85 — LOGARITHMIC FUNCTIONS
+Print page 86 — LOGARITHMIC FUNCTIONS
+Print page 87 — LOGARITHMIC FUNCTIONS
+Print page 88 — LOGARITHMIC FUNCTIONS
+Print page 89 — PROOF
+Print page 90 — HYPERBOLIC FUNCTIONS
+Print page 91 — HYPERBOLIC FUNCTIONS
+Print page 92 — GRAPHS OF HYPERBOLIC FUNCTIONS
+Print page 93 — IDENTITIES INVOLVING HYPERBOLIC FUNCTIONS
+Print page 94 — INVERSE HYPERBOLIC FUNCTIONS
+Print page 95 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 96 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 97 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 98 — SECTION EXERCISES (statements; answers are separated to the answers part at the end of this section)
+Print page 99 — CHAPTER 1 REVIEW APPARATUS — KEY TERMS, KEY EQUATIONS, KEY CONCEPTS
+Print page 100 — KEY TERMS (50 terms, alphabetical as printed)
+Print page 101 — KEY CONCEPTS (Chapter Review, as printed; 26 bullets)
+Print page 102 — CHAPTER REVIEW EXERCISES (statements; answers separated)
+Print page 103 — CHAPTER REVIEW EXERCISES (statements; answers separated)
+Print page 104 — (blank page in print — no content carried)
+Print page 105 — CALCULUS VOLUME 1 (OpenStax) — CHAPTER 2: LIMITS
+Print page 106 — CALCULUS VOLUME 1 (OpenStax) — CHAPTER 2: LIMITS
+Print page 107 — THE TANGENT PROBLEM AND DIFFERENTIAL CALCULUS
+Print page 108 — THE TANGENT PROBLEM AND DIFFERENTIAL CALCULUS
+Print page 109 — THE TANGENT PROBLEM AND DIFFERENTIAL CALCULUS
+Print page 110 — THE TANGENT PROBLEM AND DIFFERENTIAL CALCULUS
+Print page 111 — THE AREA PROBLEM AND INTEGRAL CALCULUS
+Print page 112 — THE AREA PROBLEM AND INTEGRAL CALCULUS
+Print page 113 — EXERCISES (Section 2.1)
+Print page 114 — EXERCISES
+Print page 115 — EXERCISES
+Print page 116 — EXERCISES
+Print page 117 — CALCULUS VOLUME 1 (OpenStax) — CHAPTER 2, SECTION 2.2
+Print page 118 — INTUITIVE DEFINITION OF A LIMIT
+Print page 119 — INTUITIVE DEFINITION OF A LIMIT
+Print page 120 — INTUITIVE DEFINITION OF A LIMIT
+Print page 121 — INTUITIVE DEFINITION OF A LIMIT
+Print page 122 — INTUITIVE DEFINITION OF A LIMIT
+Print page 123 — THE EXISTENCE OF A LIMIT
+Print page 124 — ONE-SIDED LIMITS
+Print page 125 — ONE-SIDED LIMITS
+Print page 126 — INFINITE LIMITS
+Print page 127 — INFINITE LIMITS
+Print page 128 — INFINITE LIMITS
+Print page 129 — INFINITE LIMITS
+Print page 130 — INFINITE LIMITS
+Print page 131 — INFINITE LIMITS
+Print page 132 — INFINITE LIMITS
+Print page 133 — EXERCISES
+Print page 134 — EXERCISES
+Print page 135 — EXERCISES
+Print page 136 — EXERCISES
+Print page 137 — EXERCISES
+Print page 138 — EXERCISES
+Print page 139 — EXERCISES
+Print page 140 — EXERCISES
+Print page 141 — EVALUATING LIMITS WITH THE LIMIT LAWS
+Print page 142 — EVALUATING LIMITS WITH THE LIMIT LAWS
+Print page 143 — LIMITS OF POLYNOMIAL AND RATIONAL FUNCTIONS
+Print page 144 — ADDITIONAL LIMIT EVALUATION TECHNIQUES
+Print page 145 — ADDITIONAL LIMIT EVALUATION TECHNIQUES
+Print page 146 — ADDITIONAL LIMIT EVALUATION TECHNIQUES
+Print page 147 — ADDITIONAL LIMIT EVALUATION TECHNIQUES
+Print page 148 — ADDITIONAL LIMIT EVALUATION TECHNIQUES
+Print page 149 — THE SQUEEZE THEOREM
+Print page 150 — THE SQUEEZE THEOREM
+Print page 151 — THE SQUEEZE THEOREM
+Print page 152 — THE SQUEEZE THEOREM
+Print page 153 — THE SQUEEZE THEOREM
+Print page 154 — EXERCISES
+Print page 155 — EXERCISES
+Print page 156 — CONTINUITY AT A POINT
+Print page 157 — CONTINUITY AT A POINT
+Print page 158 — CONTINUITY AT A POINT
+Print page 159 — CONTINUITY AT A POINT
+Print page 160 — CONTINUITY AT A POINT
+Print page 161 — TYPES OF DISCONTINUITIES
+Print page 162 — TYPES OF DISCONTINUITIES
+Print page 163 — CONTINUITY OVER AN INTERVAL
+Print page 164 — PROOF
+Print page 165 — THE INTERMEDIATE VALUE THEOREM
+Print page 166 — EXERCISES
+Print page 167 — EXERCISES
+Print page 168 — EXERCISES
+Print page 169 — CALCULUS VOLUME 1 (OpenStax) — CHAPTER 2, SECTION 2.5
+Print page 170 — QUANTIFYING CLOSENESS
+Print page 171 — QUANTIFYING CLOSENESS
+Print page 172 — QUANTIFYING CLOSENESS
+Print page 173 — QUANTIFYING CLOSENESS
+Print page 174 — QUANTIFYING CLOSENESS
+Print page 175 — QUANTIFYING CLOSENESS
+Print page 176 — PROOF
+Print page 177 — PROOF
+Print page 178 — ONE-SIDED AND INFINITE LIMITS
+Print page 179 — EXERCISES
+Print page 180 — EXERCISES
+Print page 181 — EXERCISES
+Print page 182 — CHAPTER 2 REVIEW APPARATUS — KEY TERMS
+Print page 183 — KEY TERMS — CHAPTER 2 (32 terms, with the book's definitions)
+Print page 184 — KEY CONCEPTS — CHAPTER 2
+Print page 185 — CHAPTER 2 REVIEW EXERCISES
+Print page 186 — CHAPTER 2 REVIEW EXERCISES
+Print page 187 — Chapter Introduction
+Print page 188 — Chapter Introduction
+Print page 189 — TANGENT LINES
+Print page 190 — TANGENT LINES
+Print page 191 — TANGENT LINES
+Print page 192 — TANGENT LINES
+Print page 193 — TANGENT LINES
+Print page 194 — THE DERIVATIVE OF A FUNCTION AT A POINT
+Print page 195 — THE DERIVATIVE OF A FUNCTION AT A POINT
+Print page 196 — VELOCITIES AND RATES OF CHANGE
+Print page 197 — VELOCITIES AND RATES OF CHANGE
+Print page 198 — VELOCITIES AND RATES OF CHANGE
+Print page 199 — KEY CONCEPTS — THE BOOK'S OWN SUMMARY, IN FULL
+Print page 200 — KEY CONCEPTS — THE BOOK'S OWN SUMMARY, IN FULL
+Print page 201 — KEY CONCEPTS — THE BOOK'S OWN SUMMARY, IN FULL
+Print page 202 — KEY CONCEPTS — THE BOOK'S OWN SUMMARY, IN FULL
+Print page 203 — ANSWERS TO THE EXERCISES
+Print page 204 — DERIVATIVE FUNCTIONS
+Print page 205 — DERIVATIVE FUNCTIONS
+Print page 206 — GRAPHING A DERIVATIVE
+Print page 207 — GRAPHING A DERIVATIVE
+Print page 208 — PROOF
+Print page 209 — PROOF
+Print page 210 — PROOF
+Print page 211 — HIGHER-ORDER DERIVATIVES
+Print page 212 — HIGHER-ORDER DERIVATIVES
+Print page 213 — EXERCISES
+Print page 214 — EXERCISES
+Print page 215 — EXERCISES
+Print page 216 — EXERCISES
+Print page 217 — THE CONSTANT RULE
+Print page 218 — THE POWER RULE
+Print page 219 — PROOF
+Print page 220 — THE SUM, DIFFERENCE, AND CONSTANT MULTIPLE RULES
+Print page 221 — PROOF
+Print page 222 — THE PRODUCT RULE
+Print page 223 — PROOF
+Print page 224 — THE QUOTIENT RULE
+Print page 225 — COMBINING DIFFERENTIATION RULES
+Print page 226 — COMBINING DIFFERENTIATION RULES
+Print page 227 — COMBINING DIFFERENTIATION RULES
+Print page 228 — COMBINING DIFFERENTIATION RULES
+Print page 229 — EXERCISES
+Print page 230 — EXERCISES
+Print page 231 — CHAPTER 3, SECTION 3.4: Derivatives as Rates of Change
+Print page 232 — AMOUNT OF CHANGE FORMULA
+Print page 233 — MOTION ALONG A LINE
+Print page 234 — POPULATION CHANGE
+Print page 235 — CHANGES IN COST AND REVENUE
+Print page 236 — EXERCISES
+Print page 237 — EXERCISES
+Print page 238 — EXERCISES
+Print page 239 — EXERCISES
+Print page 240 — EXERCISES
+Print page 241 — EXERCISES
+Print page 242 — CHAPTER 3, SECTION 3.5: Derivatives of Trigonometric Functions
+Print page 243 — PROOF
+Print page 244 — PROOF
+Print page 245 — PROOF
+Print page 246 — DERIVATIVES OF OTHER TRIGONOMETRIC FUNCTIONS
+Print page 247 — DERIVATIVES OF OTHER TRIGONOMETRIC FUNCTIONS
+Print page 248 — HIGHER-ORDER DERIVATIVES
+Print page 249 — EXERCISES
+Print page 250 — EXERCISES
+Print page 251 — DERIVING THE CHAIN RULE
+Print page 252 — THE CHAIN AND POWER RULES COMBINED
+Print page 253 — THE CHAIN AND POWER RULES COMBINED
+Print page 254 — COMBINING THE CHAIN RULE WITH OTHER RULES
+Print page 255 — COMPOSITES OF THREE OR MORE FUNCTIONS
+Print page 256 — PROOF
+Print page 257 — PROOF
+Print page 258 — EXERCISES
+Print page 259 — EXERCISES
+Print page 260 — CHAPTER 3, SECTION 3.7: Derivatives of Inverse Functions
+Print page 261 — THE DERIVATIVE OF AN INVERSE FUNCTION
+Print page 262 — THE DERIVATIVE OF AN INVERSE FUNCTION
+Print page 263 — DERIVATIVES OF INVERSE TRIGONOMETRIC FUNCTIONS
+Print page 264 — DERIVATIVES OF INVERSE TRIGONOMETRIC FUNCTIONS
+Print page 265 — DERIVATIVES OF INVERSE TRIGONOMETRIC FUNCTIONS
+Print page 266 — EXERCISES
+Print page 267 — EXERCISES
+Print page 268 — ANSWERS TO THE EXERCISES
+Print page 269 — IMPLICIT DIFFERENTIATION
+Print page 270 — IMPLICIT DIFFERENTIATION
+Print page 271 — IMPLICIT DIFFERENTIATION
+Print page 272 — FINDING TANGENT LINES IMPLICITLY
+Print page 273 — FINDING TANGENT LINES IMPLICITLY
+Print page 274 — FINDING TANGENT LINES IMPLICITLY
+Print page 275 — EXERCISES
+Print page 276 — CHAPTER 3, SECTION 3.9: Derivatives of Exponential and Logarithmic Functions
+Print page 277 — DERIVATIVE OF THE EXPONENTIAL FUNCTION
+Print page 278 — DERIVATIVE OF THE EXPONENTIAL FUNCTION
+Print page 279 — DERIVATIVE OF THE EXPONENTIAL FUNCTION
+Print page 280 — DERIVATIVE OF THE LOGARITHMIC FUNCTION
+Print page 281 — PROOF
+Print page 282 — PROOF
+Print page 283 — LOGARITHMIC DIFFERENTIATION
+Print page 284 — LOGARITHMIC DIFFERENTIATION
+Print page 285 — EXERCISES
+Print page 286 — EXERCISES
+Print page 287 — EXERCISES
+Print page 288 — ANSWERS TO THE CHAPTER 3 REVIEW EXERCISES
+Print page 289 — CHAPTER 3 REVIEW APPARATUS
+Print page 290 — CHAPTER 3 REVIEW APPARATUS
+Print page 291 — CHAPTER 3 REVIEW APPARATUS
+Print page 292 — EXERCISES
+Print page 293 — CHAPTER 3 REVIEW EXERCISES
+Print page 294 — (blank page in print — no content carried)
+Print page 295 — Chapter Introduction
+Print page 296 — Chapter Introduction
+Print page 297 — Setting Up Related-Rates Problems
+Print page 298 — Examples Of The Process
+Print page 299 — Examples Of The Process
+Print page 300 — Examples Of The Process
+Print page 301 — Examples Of The Process
+Print page 302 — Examples Of The Process
+Print page 303 — Exercises
+Print page 304 — Exercises
+Print page 305 — Exercises
+Print page 306 — Exercises
+Print page 307 — Exercises
+Print page 308 — Answers To The Exercises
+Print page 309 — Linear Approximation Of A Function At A Point
+Print page 310 — Linear Approximation Of A Function At A Point
+Print page 311 — Linear Approximation Of A Function At A Point
+Print page 312 — Linear Approximation Of A Function At A Point
+Print page 313 — Differentials
+Print page 314 — Differentials
+Print page 315 — Calculating The Amount Of Error
+Print page 316 — Calculating The Amount Of Error
+Print page 317 — Exercises
+Print page 318 — Absolute Extrema
+Print page 319 — Absolute Extrema
+Print page 320 — Absolute Extrema
+Print page 321 — Local Extrema And Critical Points
+Print page 322 — Proof
+Print page 323 — Proof
+Print page 324 — Locating Absolute Extrema
+Print page 325 — Locating Absolute Extrema
+Print page 326 — Locating Absolute Extrema
+Print page 327 — Exercises
+Print page 328 — Exercises
+Print page 329 — Exercises
+Print page 330 — Answers To The Exercises
+Print page 331 — Proof
+Print page 332 — Proof
+Print page 333 — The Mean Value Theorem And Its Meaning
+Print page 334 — Proof
+Print page 335 — Proof
+Print page 336 — Corollaries Of The Mean Value Theorem
+Print page 337 — Proof
+Print page 338 — Exercises
+Print page 339 — Exercises
+Print page 340 — 1. The First Derivative Test
+Print page 341 — 1. The First Derivative Test
+Print page 342 — 1. The First Derivative Test
+Print page 343 — 1. The First Derivative Test
+Print page 344 — 2. Concavity And Points Of Inflection
+Print page 345 — 2. Concavity And Points Of Inflection
+Print page 346 — 2. Concavity And Points Of Inflection
+Print page 347 — 2. Concavity And Points Of Inflection
+Print page 348 — 3. The Second Derivative Test
+Print page 349 — 3. The Second Derivative Test
+Print page 350 — Exercises
+Print page 351 — Exercises
+Print page 352 — Exercises
+Print page 353 — Exercises
+Print page 354 — Exercises
+Print page 355 — Limits At Infinity And Horizontal Asymptotes
+Print page 356 — Limits At Infinity And Horizontal Asymptotes
+Print page 357 — Limits At Infinity And Horizontal Asymptotes
+Print page 358 — Limits At Infinity And Horizontal Asymptotes
+Print page 359 — Infinite Limits At Infinity
+Print page 360 — Formal Definitions
+Print page 361 — Formal Definitions
+Print page 362 — End Behavior For Polynomial Functions
+Print page 363 — End Behavior For Polynomial Functions
+Print page 364 — End Behavior For Polynomial Functions
+Print page 365 — End Behavior For Algebraic Functions
+Print page 366 — End Behavior For Algebraic Functions
+Print page 367 — End Behavior For Algebraic Functions
+Print page 368 — End Behavior For Algebraic Functions
+Print page 369 — Determining End Behavior For Transcendental Functions
+Print page 370 — Determining End Behavior For Transcendental Functions
+Print page 371 — Guidelines For Drawing The Graph Of A Function
+Print page 372 — Guidelines For Drawing The Graph Of A Function
+Print page 373 — Guidelines For Drawing The Graph Of A Function
+Print page 374 — Guidelines For Drawing The Graph Of A Function
+Print page 375 — Guidelines For Drawing The Graph Of A Function
+Print page 376 — Guidelines For Drawing The Graph Of A Function
+Print page 377 — Guidelines For Drawing The Graph Of A Function
+Print page 378 — Guidelines For Drawing The Graph Of A Function
+Print page 379 — Exercises
+Print page 380 — Exercises
+Print page 381 — Exercises
+Print page 382 — Solving Optimization Problems Over A Closed, Bounded Interval
+Print page 383 — Solving Optimization Problems Over A Closed, Bounded Interval
+Print page 384 — Solving Optimization Problems Over A Closed, Bounded Interval
+Print page 385 — Solving Optimization Problems Over A Closed, Bounded Interval
+Print page 386 — Solving Optimization Problems Over A Closed, Bounded Interval
+Print page 387 — Solving Optimization Problems Over A Closed, Bounded Interval
+Print page 388 — Solving Optimization Problems Over A Closed, Bounded Interval
+Print page 389 — Solving Optimization Problems When The Interval Is Not Closed Or Is Unbounded
+Print page 390 — Solving Optimization Problems When The Interval Is Not Closed Or Is Unbounded
+Print page 391 — Exercises
+Print page 392 — Exercises
+Print page 393 — Exercises
+Print page 394 — Exercises
+Print page 395 — Applying L’Hôpital’S Rule
+Print page 396 — Applying L’Hôpital’S Rule
+Print page 397 — Proof
+Print page 398 — Proof
+Print page 399 — Proof
+Print page 400 — Other Indeterminate Forms
+Print page 401 — Indeterminate Form Of Type Zero Times Infinity (0*Infinity)
+Print page 402 — Indeterminate Form Of Type Infinity Minus Infinity (Infinity-Infinity)
+Print page 403 — Indeterminate Form Of Type Infinity Minus Infinity (Infinity-Infinity)
+Print page 404 — Growth Rates Of Functions
+Print page 405 — Growth Rates Of Functions
+Print page 406 — Growth Rates Of Functions
+Print page 407 — Growth Rates Of Functions
+Print page 408 — Exercises
+Print page 409 — Answers To The Exercises
+Print page 410 — Describing Newton’S Method
+Print page 411 — Describing Newton’S Method
+Print page 412 — Describing Newton’S Method
+Print page 413 — Failures Of Newton’S Method
+Print page 414 — Failures Of Newton’S Method
+Print page 415 — Other Iterative Processes
+Print page 416 — Other Iterative Processes
+Print page 417 — Other Iterative Processes
+Print page 418 — Exercises
+Print page 419 — Exercises
+Print page 420 — Section 4.10 — Antiderivatives
+Print page 421 — The Reverse Of Differentiation
+Print page 422 — Indefinite Integrals
+Print page 423 — Indefinite Integrals
+Print page 424 — Indefinite Integrals
+Print page 425 — Indefinite Integrals
+Print page 426 — Indefinite Integrals
+Print page 427 — Initial-Value Problems
+Print page 428 — Initial-Value Problems
+Print page 429 — Initial-Value Problems
+Print page 430 — Exercises
+Print page 431 — Chapter 4 Review Apparatus
+Print page 432 — KEY TERMS (union of the section glossaries)
+Print page 433 — KEY CONCEPTS (the sections' own bullets, in full)
+Print page 434 — KEY CONCEPTS (the sections' own bullets, in full)
+Print page 435 — KEY CONCEPTS (the sections' own bullets, in full)
+Print page 436 — (blank page in print — no content carried)
+Print page 437 — Chapter Introduction
+Print page 438 — Chapter Introduction
+Print page 439 — Sigma (Summation) Notation
+Print page 440 — Proof
+Print page 441 — Proof
+Print page 442 — Approximating Area
+Print page 443 — Approximating Area
+Print page 444 — Approximating Area
+Print page 445 — Approximating Area
+Print page 446 — Approximating Area
+Print page 447 — Approximating Area
+Print page 448 — Approximating Area
+Print page 449 — Forming Riemann Sums
+Print page 450 — Forming Riemann Sums
+Print page 451 — Exercises
+Print page 452 — Exercises
+Print page 453 — Exercises
+Print page 454 — Exercises
+Print page 455 — Exercises
+Print page 456 — Section 5.2 — The Definite Integral
+Print page 457 — Definition And Notation
+Print page 458 — Definition And Notation
+Print page 459 — Evaluating Definite Integrals
+Print page 460 — Net Signed Area
+Print page 461 — Net Signed Area
+Print page 462 — Total Area
+Print page 463 — Total Area
+Print page 464 — Properties Of The Definite Integral
+Print page 465 — Properties Of The Definite Integral
+Print page 466 — Comparison Properties Of Integrals
+Print page 467 — Average Value Of A Function
+Print page 468 — Average Value Of A Function
+Print page 469 — Exercises
+Print page 470 — Exercises
+Print page 471 — Exercises
+Print page 472 — Exercises
+Print page 473 — What This Section Teaches
+Print page 474 — Proof
+Print page 475 — Proof
+Print page 476 — Fundamental Theorem Of Calculus Part 1: Integrals And Antiderivatives
+Print page 477 — Proof
+Print page 478 — Fundamental Theorem Of Calculus, Part 2: The Evaluation Theorem
+Print page 479 — Proof
+Print page 480 — Proof
+Print page 481 — Proof
+Print page 482 — Proof
+Print page 483 — Proof
+Print page 484 — Exercises
+Print page 485 — Exercises
+Print page 486 — Exercises
+Print page 487 — Exercises
+Print page 488 — Exercises
+Print page 489 — Basic Integration Formulas
+Print page 490 — The Net Change Theorem
+Print page 491 — The Net Change Theorem
+Print page 492 — The Net Change Theorem
+Print page 493 — Applying The Net Change Theorem
+Print page 494 — Integrating Even And Odd Functions
+Print page 495 — Integrating Even And Odd Functions
+Print page 496 — Exercises
+Print page 497 — Exercises
+Print page 498 — Exercises
+Print page 499 — Exercises
+Print page 500 — Exercises
+Print page 501 — Exercises
+Print page 502 — Exercises
+Print page 503 — Exercises
+Print page 504 — Exercises
+Print page 505 — Exercises
+Print page 506 — Exercises
+Print page 507 — What This Section Teaches
+Print page 508 — Proof
+Print page 509 — Proof
+Print page 510 — Proof
+Print page 511 — Substitution For Definite Integrals
+Print page 512 — Substitution For Definite Integrals
+Print page 513 — Substitution For Definite Integrals
+Print page 514 — Exercises
+Print page 515 — Exercises
+Print page 516 — Section 5.6 — Integrals Involving Exponential and Logarithmic Functions
+Print page 517 — Integrals Of Exponential Functions
+Print page 518 — Integrals Of Exponential Functions
+Print page 519 — Integrals Of Exponential Functions
+Print page 520 — Integrals Of Exponential Functions
+Print page 521 — Integrals Of Exponential Functions
+Print page 522 — Integrals Involving Logarithmic Functions
+Print page 523 — Integrals Involving Logarithmic Functions
+Print page 524 — Exercises
+Print page 525 — Exercises
+Print page 526 — Exercises
+Print page 527 — Integrals That Result In Inverse Sine Functions
+Print page 528 — Proof
+Print page 529 — Integrals Resulting In Other Inverse Trigonometric Functions
+Print page 530 — Exercises
+Print page 531 — Exercises
+Print page 532 — Exercises
+Print page 533 — Chapter 5 Review Apparatus — Key Terms
+Print page 534 — Key Equations
+Print page 535 — Key Equations
+Print page 536 — Key Concepts
+Print page 537 — Chapter 5 Review Exercises
+Print page 538 — Chapter 5 Review Exercises
+Print page 539 — Chapter 6 — Applications of Integration (Chapter Introduction)
+Print page 540 — Section 6.1 — Areas between Curves
+Print page 541 — AREA OF A REGION BETWEEN TWO CURVES
+Print page 542 — AREA OF A REGION BETWEEN TWO CURVES
+Print page 543 — AREA OF A REGION BETWEEN TWO CURVES
+Print page 544 — AREAS OF COMPOUND REGIONS
+Print page 545 — AREAS OF COMPOUND REGIONS
+Print page 546 — REGIONS DEFINED WITH RESPECT TO Y
+Print page 547 — REGIONS DEFINED WITH RESPECT TO Y
+Print page 548 — EXERCISES
+Print page 549 — EXERCISES
+Print page 550 — EXERCISES
+Print page 551 — EXERCISES
+Print page 552 — VOLUME AND THE SLICING METHOD
+Print page 553 — VOLUME AND THE SLICING METHOD
+Print page 554 — VOLUME AND THE SLICING METHOD
+Print page 555 — SOLIDS OF REVOLUTION
+Print page 556 — SOLIDS OF REVOLUTION
+Print page 557 — SOLIDS OF REVOLUTION
+Print page 558 — THE DISK METHOD
+Print page 559 — THE DISK METHOD
+Print page 560 — THE DISK METHOD
+Print page 561 — THE DISK METHOD
+Print page 562 — THE WASHER METHOD
+Print page 563 — THE WASHER METHOD
+Print page 564 — THE WASHER METHOD
+Print page 565 — EXERCISES
+Print page 566 — EXERCISES
+Print page 567 — EXERCISES
+Print page 568 — EXERCISES
+Print page 569 — EXERCISES
+Print page 570 — THE METHOD OF CYLINDRICAL SHELLS
+Print page 571 — THE METHOD OF CYLINDRICAL SHELLS
+Print page 572 — THE METHOD OF CYLINDRICAL SHELLS
+Print page 573 — THE METHOD OF CYLINDRICAL SHELLS
+Print page 574 — THE METHOD OF CYLINDRICAL SHELLS
+Print page 575 — THE METHOD OF CYLINDRICAL SHELLS
+Print page 576 — THE METHOD OF CYLINDRICAL SHELLS
+Print page 577 — THE METHOD OF CYLINDRICAL SHELLS
+Print page 578 — WHICH METHOD SHOULD WE USE?
+Print page 579 — WHICH METHOD SHOULD WE USE?
+Print page 580 — EXERCISES
+Print page 581 — EXERCISES
+Print page 582 — Section 6.4 — Arc Length of a Curve and Surface Area
+Print page 583 — ARC LENGTH OF THE CURVE Y = F(X)
+Print page 584 — ARC LENGTH OF THE CURVE Y = F(X)
+Print page 585 — ARC LENGTH OF THE CURVE X = G(Y)
+Print page 586 — AREA OF A SURFACE OF REVOLUTION
+Print page 587 — AREA OF A SURFACE OF REVOLUTION
+Print page 588 — AREA OF A SURFACE OF REVOLUTION
+Print page 589 — AREA OF A SURFACE OF REVOLUTION
+Print page 590 — AREA OF A SURFACE OF REVOLUTION
+Print page 591 — AREA OF A SURFACE OF REVOLUTION
+Print page 592 — EXERCISES
+Print page 593 — EXERCISES
+Print page 594 — EXERCISES
+Print page 595 — MASS AND DENSITY
+Print page 596 — MASS AND DENSITY
+Print page 597 — MASS AND DENSITY
+Print page 598 — WORK DONE BY A FORCE
+Print page 599 — WORK DONE BY A FORCE
+Print page 600 — WORK DONE IN PUMPING
+Print page 601 — WORK DONE IN PUMPING
+Print page 602 — WORK DONE IN PUMPING
+Print page 603 — WORK DONE IN PUMPING
+Print page 604 — HYDROSTATIC FORCE AND PRESSURE
+Print page 605 — HYDROSTATIC FORCE AND PRESSURE
+Print page 606 — HYDROSTATIC FORCE AND PRESSURE
+Print page 607 — HYDROSTATIC FORCE AND PRESSURE
+Print page 608 — HYDROSTATIC FORCE AND PRESSURE
+Print page 609 — EXERCISES
+Print page 610 — EXERCISES
+Print page 611 — CENTER OF MASS AND MOMENTS
+Print page 612 — CENTER OF MASS AND MOMENTS
+Print page 613 — CENTER OF MASS AND MOMENTS
+Print page 614 — CENTER OF MASS AND MOMENTS
+Print page 615 — CENTER OF MASS OF THIN PLATES
+Print page 616 — CENTER OF MASS OF THIN PLATES
+Print page 617 — CENTER OF MASS OF THIN PLATES
+Print page 618 — CENTER OF MASS OF THIN PLATES
+Print page 619 — CENTER OF MASS OF THIN PLATES
+Print page 620 — THE SYMMETRY PRINCIPLE
+Print page 621 — THE SYMMETRY PRINCIPLE
+Print page 622 — THE SYMMETRY PRINCIPLE
+Print page 623 — THEOREM OF PAPPUS
+Print page 624 — THEOREM OF PAPPUS
+Print page 625 — EXERCISES
+Print page 626 — EXERCISES
+Print page 627 — THE NATURAL LOGARITHM AS AN INTEGRAL
+Print page 628 — PROPERTIES OF THE NATURAL LOGARITHM
+Print page 629 — PROPERTIES OF THE NATURAL LOGARITHM
+Print page 630 — PROPERTIES OF THE NATURAL LOGARITHM
+Print page 631 — THE EXPONENTIAL FUNCTION
+Print page 632 — PROPERTIES OF THE EXPONENTIAL FUNCTION
+Print page 633 — PROPERTIES OF THE EXPONENTIAL FUNCTION
+Print page 634 — GENERAL LOGARITHMIC AND EXPONENTIAL FUNCTIONS
+Print page 635 — GENERAL LOGARITHMIC AND EXPONENTIAL FUNCTIONS
+Print page 636 — EXERCISES
+Print page 637 — EXPONENTIAL GROWTH MODEL
+Print page 638 — EXPONENTIAL GROWTH MODEL
+Print page 639 — EXPONENTIAL GROWTH MODEL
+Print page 640 — EXPONENTIAL GROWTH MODEL
+Print page 641 — EXPONENTIAL DECAY MODEL
+Print page 642 — EXPONENTIAL DECAY MODEL
+Print page 643 — EXPONENTIAL DECAY MODEL
+Print page 644 — EXERCISES
+Print page 645 — EXERCISES
+Print page 646 — EXERCISES
+Print page 647 — DERIVATIVES AND INTEGRALS OF THE HYPERBOLIC FUNCTIONS
+Print page 648 — DERIVATIVES AND INTEGRALS OF THE HYPERBOLIC FUNCTIONS
+Print page 649 — DERIVATIVES AND INTEGRALS OF THE HYPERBOLIC FUNCTIONS
+Print page 650 — CALCULUS OF INVERSE HYPERBOLIC FUNCTIONS
+Print page 651 — CALCULUS OF INVERSE HYPERBOLIC FUNCTIONS
+Print page 652 — CALCULUS OF INVERSE HYPERBOLIC FUNCTIONS
+Print page 653 — APPLICATIONS
+Print page 654 — APPLICATIONS
+Print page 655 — EXERCISES
+Print page 656 — EXERCISES
+Print page 657 — Chapter 6 Review Apparatus — Key Terms
+Print page 658 — Chapter 6 Review Apparatus — Key Equations
+Print page 659 — Chapter 6 Review Apparatus — Key Equations (rows 17–18) / Key Concepts
+Print page 660 — Chapter 6 Review Apparatus — Key Concepts
+Print page 661 — Chapter 6 Review Apparatus — Review Exercises (note; exercises carried at end of Section 6.9)
+Print page 662 — Chapter 6 Review Exercises
+Print page 663 — Chapter 6 Review Exercises
+Print page 664 — (blank page in print — no content carried)
+Print page 665 — APPENDIX A — TABLE OF INTEGRALS: BASIC INTEGRALS (entry 1)
+Print page 666 — TRIGONOMETRIC INTEGRALS (entry 22)
+Print page 667 — EXPONENTIAL AND LOGARITHMIC INTEGRALS (entry 44)
+Print page 668 — INVERSE TRIGONOMETRIC INTEGRALS (entry 66)
+Print page 669 — INTEGRALS INVOLVING A2 - U2, A > 0 (entry 85)
+Print page 670 — INTEGRALS INVOLVING A + BU, A != 0 (entry 104)
+Print page 671 — APPENDIX B — TABLE OF DERIVATIVES: GENERAL FORMULAS (entry 1)
+Print page 672 — HYPERBOLIC FUNCTIONS (entry 27)
+Print page 673 — APPENDIX C — REVIEW OF PRE-CALCULUS: FORMULAS FROM GEOMETRY
+Print page 674 — FORMULAS FROM TRIGONOMETRY (Right-Angle Trigonometry)
+Print page 675 — FORMULAS FROM TRIGONOMETRY: LAW OF COSINES (then Addition and Subtraction Formulas)
+Print page 676 — (blank page in print — no content carried)
+
+PAGE AUDIO. One recording per carried print page is delivered with
+this edition (Audio/Pages/Print-Page-<N>.mp3), each checked against
+the text it was made from and each opening with its spoken "Print
+page N." marker, plus an offline page-range player
+(Play-a-Page-Range.html: start and end page, play and stop, previous
+and next page, a status line; it uses no network). The per-page
+recording list is delivered with this edition's audit receipts.
+Figure recordings are unchanged from the November 24 completion.
+
+=====================================================================
+
+Print page 1.
+
+=====================================================================
+FRONT MATTER — PREFACE
+=====================================================================
+================================================================
+
+Welcome to Calculus Volume 1, an OpenStax resource. This textbook was written to increase student access to high-quality learning materials, maintaining highest standards of academic rigor at little to no cost.
+
+=====================================================================
+ABOUT OPENSTAX
+=====================================================================
+
+OpenStax is part of Rice University, which is a 501(c)(3) nonprofit charitable corporation. Our mission is to make an amazing education accessible for all. Our first openly licensed college textbook was published in 2012, and our library has since scaled to over 25 books for college and AP® courses used by hundreds of thousands of students. OpenStax Tutor, our low-cost personalized learning tool, is being used in college courses throughout the country. Through our partnerships with philanthropic foundations and our alliance with other educational resource organizations, OpenStax is breaking down the most common barriers to learning and empowering students and instructors to succeed.
+
+=====================================================================
+ABOUT OPENSTAX'S RESOURCES
+=====================================================================
+
+---------------------------------------------------------------------
+CUSTOMIZATION
+---------------------------------------------------------------------
+
+Calculus Volume 1 is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC-BY-NC-SA) license, which means that you can distribute, remix, and build upon the content, as long as you provide attribution to OpenStax and its content contributors, do not use the content for commercial purposes, and distribute the content under the same CC-BY-NC-SA license.
+
+Because our books are openly licensed, you are free to use the entire book or pick and choose the sections that are most relevant to the needs of your course. Feel free to remix the content by assigning your students certain chapters and sections in your syllabus, in the order that you prefer. You can even provide a direct link in your syllabus to the sections in the web view of your book.
+
+Instructors also have the option of creating a customized version of their OpenStax book. The custom version can be made available to students in low-cost print or digital form through their campus bookstore. Visit your book page on OpenStax.org for more information.
+
+---------------------------------------------------------------------
+ERRATA
+---------------------------------------------------------------------
+
+All OpenStax textbooks undergo a rigorous review process. However, like any professional-grade textbook, errors sometimes occur. Since our books are web based, we can make updates periodically when deemed pedagogically necessary. If you have a correction to suggest, submit it through the link on your book page on OpenStax.org. Subject matter experts review all errata suggestions. OpenStax is committed to remaining transparent about all updates, so you will also find a list of past errata changes on your book page on OpenStax.org.
+
+---------------------------------------------------------------------
+FORMAT
+---------------------------------------------------------------------
+
+You can access this textbook for free in web view or PDF through OpenStax.org, and for a low cost in print.
+
+=====================================================================
+ABOUT CALCULUS VOLUME 1
+=====================================================================
+
+Calculus is designed for the typical two- or three-semester general calculus course, incorporating innovative features to enhance student learning. The book guides students through the core concepts of calculus and helps them understand how those concepts apply to their lives and the world around them. Due to the comprehensive nature of the material, we are offering the book in three volumes for flexibility and efficiency. Volume 1 covers functions, limits, derivatives, and integration.
+
+---------------------------------------------------------------------
+COVERAGE AND SCOPE
+---------------------------------------------------------------------
+
+Our Calculus Volume 1 textbook adheres to the scope and sequence of most general calculus courses nationwide. We have worked to make calculus interesting and accessible to students while maintaining the mathematical rigor inherent in the subject. With this objective in mind, the content of the three volumes of Calculus have been developed and arranged to provide a logical progression from fundamental to more advanced concepts, building upon what students have already learned and emphasizing connections between topics and between theory and applications. The goal of each section is to enable students not just to recognize concepts, but work with them in ways that will be useful in later courses and future careers. The organization and pedagogical features were developed and vetted with feedback from mathematics educators dedicated to the project.
+
+Volume 1:
+- Chapter 1: Functions and Graphs
+- Chapter 2: Limits
+- Chapter 3: Derivatives
+- Chapter 4: Applications of Derivatives
+
+Print page 2.
+
+- Chapter 5: Integration
+- Chapter 6: Applications of Integration
+
+Volume 2:
+- Chapter 1: Integration
+- Chapter 2: Applications of Integration
+- Chapter 3: Techniques of Integration
+- Chapter 4: Introduction to Differential Equations
+- Chapter 5: Sequences and Series
+- Chapter 6: Power Series
+- Chapter 7: Parametric Equations and Polar Coordinates
+
+Volume 3:
+- Chapter 1: Parametric Equations and Polar Coordinates
+- Chapter 2: Vectors in Space
+- Chapter 3: Vector-Valued Functions
+- Chapter 4: Differentiation of Functions of Several Variables
+- Chapter 5: Multiple Integration
+- Chapter 6: Vector Calculus
+- Chapter 7: Second-Order Differential Equations
+
+---------------------------------------------------------------------
+PEDAGOGICAL FOUNDATION
+---------------------------------------------------------------------
+
+Throughout Calculus Volume 1 you will find examples and exercises that present classical ideas and techniques as well as modern applications and methods. Derivations and explanations are based on years of classroom experience on the part of long-time calculus professors, striving for a balance of clarity and rigor that has proven successful with their students. Motivational applications cover important topics in probability, biology, ecology, business, and economics, as well as areas of physics, chemistry, engineering, and computer science. Student Projects in each chapter give students opportunities to explore interesting sidelights in pure and applied mathematics, from determining a safe distance between the grandstand and the track at a Formula One racetrack, to calculating the center of mass of the Grand Canyon Skywalk or the terminal speed of a skydiver. Chapter Opening Applications pose problems that are solved later in the chapter, using the ideas covered in that chapter. Problems include the hydraulic force against the Hoover Dam, and the comparison of relative intensity of two earthquakes. Definitions, Rules, and Theorems are highlighted throughout the text, including over 60 Proofs of theorems.
+
+---------------------------------------------------------------------
+ASSESSMENTS THAT REINFORCE KEY CONCEPTS
+---------------------------------------------------------------------
+
+In-chapter Examples walk students through problems by posing a question, stepping out a solution, and then asking students to practice the skill with a “Checkpoint” question. The book also includes assessments at the end of each chapter so students can apply what they’ve learned through practice problems. Many exercises are marked with a [T] to indicate they are suitable for solution by technology, including calculators or Computer Algebra Systems (CAS). Answers for selected exercises are available in the Answer Key at the back of the book.
+
+---------------------------------------------------------------------
+EARLY OR LATE TRANSCENDENTALS
+---------------------------------------------------------------------
+
+Calculus Volume 1 is designed to accommodate both Early and Late Transcendental approaches to calculus. Exponential and logarithmic functions are introduced informally in Chapter 1 and presented in more rigorous terms in Chapter 6. Differentiation and integration of these functions is covered in Chapters 3–5 for instructors who want to include them with other types of functions. These discussions, however, are in separate sections that can be skipped for instructors who prefer to wait until the integral definitions are given before teaching the calculus derivations of exponentials and logarithms.
+
+---------------------------------------------------------------------
+COMPREHENSIVE ART PROGRAM
+---------------------------------------------------------------------
+
+Our art program is designed to enhance students’ understanding of concepts through clear and effective illustrations, diagrams, and photographs.
+
+FIGURE (unnumbered in the book).
+The publisher's own description of this figure: A nautilus shell, a logarithmic spiral graph (r = 1.2(1.25^θ)) in polar coordinates, and a 3D shaded visualization of the area under the quadratic function f(x) = x^2 - 4x + 5.
+
+FIGURE (unnumbered in the book).
+The publisher's own description of this figure: Three 3D plots showcasing fundamental mathematical surfaces: a hemisphere, a paraboloid, and a composite solid formed by a cone and a hemisphere.
+
+---------------------------------------------------------------------
+
+Print page 3.
+
+ANSWERS TO QUESTIONS IN THE BOOK
+---------------------------------------------------------------------
+
+Answers to Examples are provided just below the question in the book. All Checkpoint answers are provided in the Answer Key. Odd-numbered Exercises and Review Exercises questions are provided to students in the Answer Key as well as the Student Solution Guide on the Student Resources page. Even-numbered answers are provided only to instructors in the Instructor Answer Guide via the Instructor Resources page.
+
+=====================================================================
+ADDITIONAL RESOURCES
+=====================================================================
+
+---------------------------------------------------------------------
+STUDENT AND INSTRUCTOR RESOURCES
+---------------------------------------------------------------------
+
+We’ve compiled additional resources for both students and instructors, including Getting Started Guides, an instructor solution manual, and PowerPoint slides. Instructor resources require a verified instructor account, which can be requested on your OpenStax.org log-in. Take advantage of these resources to supplement your OpenStax book.
+
+---------------------------------------------------------------------
+COMMUNITY HUBS
+---------------------------------------------------------------------
+
+OpenStax partners with the Institute for the Study of Knowledge Management in Education (ISKME) to offer Community Hubs on OER Commons – a platform for instructors to share community-created resources that support OpenStax books, free of charge. Through our Community Hubs, instructors can upload their own materials or download resources to use in their own courses, including additional ancillaries, teaching material, multimedia, and relevant course content. We encourage instructors to join the hubs for the subjects most relevant to your teaching and research as an opportunity both to enrich your courses and to engage with other faculty.
+
+To reach the Community Hubs, visit www.oercommons.org/hubs/OpenStax.
+
+---------------------------------------------------------------------
+PARTNER RESOURCES
+---------------------------------------------------------------------
+
+OpenStax Partners are our allies in the mission to make high-quality learning materials affordable and accessible to students and instructors everywhere. Their tools integrate seamlessly with our OpenStax titles at a low cost. To access the partner resources for your text, visit your book page on OpenStax.org.
+
+=====================================================================
+ABOUT THE AUTHORS

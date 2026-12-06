@@ -1,0 +1,649 @@
+
+=====================================================================
+
+---------------------------------------------------------------------
+SENIOR CONTRIBUTING AUTHORS
+---------------------------------------------------------------------
+
+Print page 4.
+
+Gilbert Strang, Massachusetts Institute of Technology; Dr. Strang received his PhD from UCLA in 1959 and has been teaching mathematics at MIT ever since. His Calculus online textbook is one of eleven that he has published and is the basis from which our final product has been derived and updated for today’s student. Strang is a decorated mathematician and past Rhodes Scholar at Oxford University.
+
+Edwin “Jed” Herman, University of Wisconsin-Stevens Point; Dr. Herman earned a BS in Mathematics from Harvey Mudd College in 1985, an MA in Mathematics from UCLA in 1987, and a PhD in Mathematics from the University of Oregon in 1997. He is currently a Professor at the University of Wisconsin-Stevens Point. He has more than 20 years of experience teaching college mathematics, is a student research mentor, is experienced in course development/design, and is also an avid board game designer and player.
+
+---------------------------------------------------------------------
+CONTRIBUTING AUTHORS
+---------------------------------------------------------------------
+
+Catherine Abbott, Keuka College; Nicoleta Virginia Bila, Fayetteville State University; Sheri J. Boyd, Rollins College; Joyati Debnath, Winona State University; Valeree Falduto, Palm Beach State College; Joseph Lakey, New Mexico State University; Julie Levandosky, Framingham State University; David McCune, William Jewell College; Michelle Merriweather, Bronxville High School; Kirsten R. Messer, Colorado State University - Pueblo; Alfred K. Mulzet, Florida State College at Jacksonville; William Radulovich (retired), Florida State College at Jacksonville; Erica M. Rutter, Arizona State University; David Smith, University of the Virgin Islands; Elaine A. Terry, Saint Joseph’s University; David Torain, Hampton University;
+
+---------------------------------------------------------------------
+REVIEWERS
+---------------------------------------------------------------------
+
+Print page 5.
+
+Marwan A. Abu-Sawwa, Florida State College at Jacksonville; Kenneth J. Bernard, Virginia State University; John Beyers, University of Maryland ; Charles Buehrle, Franklin & Marshall College; Matthew Cathey, Wofford College; Michael Cohen, Hofstra University; William DeSalazar, Broward County School System; Murray Eisenberg, University of Massachusetts Amherst; Kristyanna Erickson, Cecil College; Tiernan Fogarty, Oregon Institute of Technology; David French, Tidewater Community College; Marilyn Gloyer, Virginia Commonwealth University; Shawna Haider, Salt Lake Community College; Lance Hemlow, Raritan Valley Community College; Jerry Jared, The Blue Ridge School; Peter Jipsen, Chapman University; David Johnson, Lehigh University; M.R. Khadivi, Jackson State University; Robert J. Krueger, Concordia University; Tor A. Kwembe, Jackson State University; Jean-Marie Magnier, Springfield Technical Community College; Cheryl Chute Miller, SUNY Potsdam; Bagisa Mukherjee, Penn State University, Worthington Scranton Campus; Kasso Okoudjou, University of Maryland College Park; Peter Olszewski, Penn State Erie, The Behrend College; Steven Purtee, Valencia College; Alice Ramos, Bethel College; Doug Shaw, University of Northern Iowa; Hussain Elalaoui-Talibi, Tuskegee University; Jeffrey Taub, Maine Maritime Academy; William Thistleton, SUNY Polytechnic Institute; A. David Trubatch, Montclair State University; Carmen Wright, Jackson State University; Zhenbu Zhang, Jackson State University;
+
+
+=====================================================================
+APPENDIX A — TABLE OF INTEGRALS
+Every entry is carried in full, in the book's numbering (entries 1–113,
+with entries 84 and 93 each split into parts a and b in the book).
+=====================================================================
+
+=====================================================================
+BASIC INTEGRALS
+=====================================================================
+
+Print page 665.
+
+1. the integral of u to the power n d u equals u to the power n plus one over n plus one plus C, n is not equal to minus one (∫u^n du=(u^(n+1))/(n+1)+C,n!=-1)
+
+2. the integral of d u over u equals ln | u | plus C (∫(du)/(u)=ln |u|+C)
+
+3. the integral of e to the power u d u equals e to the power u plus C (∫e^u du=e^u+C)
+
+4. the integral of a to the power u d u equals a to the power u over ln a plus C (∫a^u du=(a^u)/(ln a)+C)
+
+5. the integral of sin u d u equals minus cos u plus C (∫sin u du=-cos u+C)
+
+6. the integral of cos u d u equals sin u plus C (∫cos u du=sin u+C)
+
+7. the integral of sec squared u d u equals tan u plus C (∫sec^2u du=tan u+C)
+
+8. the integral of csc squared u d u equals minus cot u plus C (∫csc^2u du=-cot u+C)
+
+9. the integral of sec u tan u d u equals sec u plus C (∫sec u tan u du=sec u+C)
+
+10. the integral of csc u cot u d u equals minus csc u plus C (∫csc u cot u du=-csc u+C)
+
+11. the integral of tan u d u equals ln | sec u | plus C (∫tan u du=ln |sec u|+C)
+
+12. the integral of cot u d u equals ln | sin u | plus C (∫cot u du=ln |sin u|+C)
+
+13. the integral of sec u d u equals ln | sec u plus tan u | plus C (∫sec u du=ln |sec u+tan u|+C)
+
+14. the integral of csc u d u equals ln | csc u minus cot u | plus C (∫csc u du=ln |csc u-cot u|+C)
+
+15. the integral of d u over the square root of a squared minus u squared, end root, equals sin to the power negative one u over a plus C (∫(du)/(sqrt(a^2-u^2))=sin^(-1)(u)/(a)+C)
+
+16. the integral of d u over a squared plus u squared equals one over a tan to the power negative one u over a plus C (∫(du)/(a^2+u^2)=(1)/(a)tan^(-1)(u)/(a)+C)
+
+17. the integral of d u over u the square root of u squared minus a squared, end root, equals one over a sec to the power negative one u over a plus C (∫(du)/(usqrt(u^2-a^2))=(1)/(a)sec^(-1)(u)/(a)+C)
+
+=====================================================================
+TRIGONOMETRIC INTEGRALS
+=====================================================================
+
+18. the integral of sin squared u d u equals one half u minus one fourth sin two u plus C (∫sin^2u du=(1)/(2)u-(1)/(4)sin 2u+C)
+
+19. the integral of cos squared u d u equals one half u plus one fourth sin two u plus C (∫cos^2u du=(1)/(2)u+(1)/(4)sin 2u+C)
+
+20. the integral of tan squared u d u equals tan u minus u plus C (∫tan^2u du=tan u-u+C)
+
+21. the integral of cot squared u d u equals minus cot u minus u plus C (∫cot^2u du=-cot u-u+C)
+
+Print page 666.
+
+22. the integral of sin cubed u d u equals minus one third (two plus sin squared u) cos u plus C (∫sin^3u du=-(1)/(3)(2+sin^2u) cos u+C)
+
+23. the integral of cos cubed u d u equals one third (two plus cos squared u) sin u plus C (∫cos^3u du=(1)/(3)(2+cos^2u) sin u+C)
+
+24. the integral of tan cubed u d u equals one half tan squared u plus ln | cos u | plus C (∫tan^3u du=(1)/(2)tan^2u+ln |cos u|+C)
+
+25. the integral of cot cubed u d u equals minus one half cot squared u minus ln | sin u | plus C (∫cot^3u du=-(1)/(2)cot^2u-ln |sin u|+C)
+
+26. the integral of sec cubed u d u equals one half sec u tan u plus one half ln | sec u plus tan u | plus C (∫sec^3u du=(1)/(2)sec u tan u+(1)/(2)ln |sec u+tan u|+C)
+
+27. the integral of csc cubed u d u equals minus one half csc u cot u plus one half ln | csc u minus cot u | plus C (∫csc^3u du=-(1)/(2)csc u cot u+(1)/(2)ln |csc u-cot u|+C)
+
+28. the integral of sin to the power n u d u equals minus one over n sin to the power n minus one u cos u plus n minus one over n the integral of sin to the power n minus two u d u (∫sin^nu du=-(1)/(n)sin^(n-1)u cos u+(n-1)/(n)∫sin^(n-2)u du)
+
+29. the integral of cos to the power n u d u equals one over n cos to the power n minus one u sin u plus n minus one over n the integral of cos to the power n minus two u d u (∫cos^nu du=(1)/(n)cos^(n-1)u sin u+(n-1)/(n)∫cos^(n-2)u du)
+
+30. the integral of tan to the power n u d u equals one over n minus one tan to the power n minus one u minus the integral of tan to the power n minus two u d u (∫tan^nu du=(1)/(n-1)tan^(n-1)u-∫tan^(n-2)u du)
+
+31. the integral of cot to the power n u d u equals negative one over n minus one cot to the power n minus one u minus the integral of cot to the power n minus two u d u (∫cot^nu du=(-1)/(n-1)cot^(n-1)u-∫cot^(n-2)u du)
+
+32. the integral of sec to the power n u d u equals one over n minus one tan u sec to the power n minus two u plus n minus two over n minus one the integral of sec to the power n minus two u d u (∫sec^nu du=(1)/(n-1)tan u sec^(n-2)u+(n-2)/(n-1)∫sec^(n-2)u du)
+
+33. the integral of csc to the power n u d u equals negative one over n minus one cot u csc to the power n minus two u plus n minus two over n minus one the integral of csc to the power n minus two u d u (∫csc^nu du=(-1)/(n-1)cot u csc^(n-2)u+(n-2)/(n-1)∫csc^(n-2)u du)
+
+34. the integral of sin a u sin b u d u equals sin ((a minus b)u) over two (a minus b) minus sin ((a plus b)u) over two (a plus b) plus C (∫sin au sin bu du=(sin((a-b)u))/(2(a-b))-(sin((a+b)u))/(2(a+b))+C)
+
+35. the integral of cos a u cos b u d u equals sin ((a minus b)u) over two (a minus b) plus sin ((a plus b)u) over two (a plus b) plus C (∫cos au cos bu du=(sin((a-b)u))/(2(a-b))+(sin((a+b)u))/(2(a+b))+C)
+
+36. the integral of sin a u cos b u d u equals minus cos ((a minus b)u) over two (a minus b) minus cos ((a plus b)u) over two (a plus b) plus C (∫sin au cos bu du=-(cos((a-b)u))/(2(a-b))-(cos((a+b)u))/(2(a+b))+C)
+
+37. the integral of u sin u d u equals sin u minus u cos u plus C (∫u sin u du=sin u-u cos u+C)
+
+38. the integral of u cos u d u equals cos u plus u sin u plus C (∫u cos u du=cos u+u sin u+C)
+
+39. the integral of u to the power n sin u d u equals minus u to the power n cos u plus n the integral of u to the power n minus one cos u d u (∫u^nsin u du=-u^ncos u+n∫u^(n-1)cos u du)
+
+40. the integral of u to the power n cos u d u equals u to the power n sin u minus n the integral of u to the power n minus one sin u d u (∫u^ncos u du=u^nsin u-n∫u^(n-1)sin u du)
+
+41. the integral of sin to the power n u cos to the power m u d u equals minus sin to the power n minus one u cos to the power m plus one u over n plus m plus n minus one over n plus m the integral of sin to the power n minus two u cos to the power m u d u (∫sin^nu cos^m u du=-(sin^(n-1) u cos^(m+1) u)/(n+m)+(n-1)/(n+m)∫sin^(n-2)u cos^mu du) ; equals sin to the power n plus one u cos to the power m minus one u over n plus m plus m minus one over n plus m the integral of sin to the power n u cos to the power m minus two u d u (=(sin^(n+1)u cos^(m-1)u)/(n+m)+(m-1)/(n+m)∫sin^nu cos^(m-2)u du)
+
+=====================================================================
+EXPONENTIAL AND LOGARITHMIC INTEGRALS
+=====================================================================
+
+42. the integral of u e to the power a u d u equals one over a squared (a u minus one)e to the power a u plus C (∫ue^(au) du=(1)/(a^2)(au-1)e^(au)+C)
+
+43. the integral of u to the power n e to the power a u d u equals one over a u to the power n e to the power a u minus n over a the integral of u to the power n minus one e to the power a u d u (∫u^ne^(au) du=(1)/(a)u^ne^(au)-(n)/(a)∫u^(n-1)e^(au) du)
+
+Print page 667.
+
+44. the integral of e to the power a u sin b u d u equals e to the power a u over a squared plus b squared (a sin b u minus b cos b u) plus C (∫e^(au)sin bu du=(e^(au))/(a^2+b^2)(a sin bu-b cos bu)+C)
+
+45. the integral of e to the power a u cos b u d u equals e to the power a u over a squared plus b squared (a cos b u plus b sin b u) plus C (∫e^(au)cos bu du=(e^(au))/(a^2+b^2)(a cos bu+b sin bu)+C)
+
+46. the integral of ln u d u equals u ln u minus u plus C (∫ln u du=u ln u-u+C)
+
+47. the integral of u to the power n ln u d u equals u to the power n plus one over (n plus one) squared [(n plus one)ln u minus one ] plus C (∫u^nln u du=(u^(n+1))/((n+1)^2)[(n+1)ln u-1]+C)
+
+48. the integral of one over u ln u d u equals ln | ln u | plus C (∫(1)/(u ln u) du=ln |ln u|+C)
+
+=====================================================================
+HYPERBOLIC INTEGRALS
+=====================================================================
+
+49. the integral of sinh u d u equals cosh u plus C (∫sinh u du=cosh u+C)
+
+50. the integral of cosh u d u equals sinh u plus C (∫cosh u du=sinh u+C)
+
+51. the integral of tanh u d u equals ln cosh u plus C (∫tanh u du=ln cosh u+C)
+
+52. the integral of coth u d u equals ln | sinh u | plus C (∫coth u du=ln |sinh u|+C)
+
+53. the integral of sech u d u equals tan to the power negative one | sinh u | plus C (∫sech u du=tan^(-1)|sinh u|+C)
+
+54. the integral of csch u d u equals ln | tanh one half u | plus C (∫csch u du=ln |tanh (1)/(2)u|+C)
+
+55. the integral of sech squared u d u equals tanh u plus C (∫sech^2u du=tanh u+C)
+
+56. the integral of csch squared u d u equals minus coth u plus C (∫csch^2u du=-coth u+C)
+
+57. the integral of sech u tanh u d u equals minus sech u plus C (∫sech u tanh u du=-sech u+C)
+
+58. the integral of csch u coth u d u equals minus csch u plus C (∫csch u coth u du=-csch u+C)
+
+=====================================================================
+INVERSE TRIGONOMETRIC INTEGRALS
+=====================================================================
+
+59. the integral of sin to the power negative one u d u equals u sin to the power negative one u plus the square root of one minus u squared, end root, plus C (∫sin^(-1)u du=u sin^(-1)u+sqrt(1-u^2)+C)
+
+60. the integral of cos to the power negative one u d u equals u cos to the power negative one u minus the square root of one minus u squared, end root, plus C (∫cos^(-1)u du=u cos^(-1)u-sqrt(1-u^2)+C)
+
+61. the integral of tan to the power negative one u d u equals u tan to the power negative one u minus one half ln (one plus u squared) plus C (∫tan^(-1)u du=u tan^(-1)u-(1)/(2)ln (1+u^2)+C)
+
+62. the integral of u sin to the power negative one u d u equals two u squared minus one over four sin to the power negative one u plus u the square root of one minus u squared, end root, over four plus C (∫u sin^(-1)u du=(2u^2-1)/(4)sin^(-1)u+(usqrt(1-u^2))/(4)+C)
+
+63. the integral of u cos to the power negative one u d u equals two u squared minus one over four cos to the power negative one u minus u the square root of one minus u squared, end root, over four plus C (∫u cos^(-1)u du=(2u^2-1)/(4)cos^(-1)u-(usqrt(1-u^2))/(4)+C)
+
+64. the integral of u tan to the power negative one u d u equals u squared plus one over two tan to the power negative one u minus u over two plus C (∫u tan^(-1)u du=(u^2+1)/(2)tan^(-1)u-(u)/(2)+C)
+
+65. the integral of u to the power n sin to the power negative one u d u equals one over n plus one [u to the power n plus one sin to the power negative one u minus the integral of u to the power n plus one d u over the square root of one minus u squared, end root, ], n is not equal to minus one (∫u^nsin^(-1)u du=(1)/(n+1)[u^(n+1)sin^(-1)u-∫(u^(n+1) du)/(sqrt(1-u^2))],n!=-1)
+
+Print page 668.
+
+66. the integral of u to the power n cos to the power negative one u d u equals one over n plus one [u to the power n plus one cos to the power negative one u plus the integral of u to the power n plus one d u over the square root of one minus u squared, end root, ], n is not equal to minus one (∫u^ncos^(-1)u du=(1)/(n+1)[u^(n+1)cos^(-1)u+∫(u^(n+1) du)/(sqrt(1-u^2))],n!=-1)
+
+67. the integral of u to the power n tan to the power negative one u d u equals one over n plus one [u to the power n plus one tan to the power negative one u minus the integral of u to the power n plus one d u over one plus u squared ], n is not equal to minus one (∫u^ntan^(-1)u du=(1)/(n+1)[u^(n+1)tan^(-1)u-∫(u^(n+1) du)/(1+u^2)],n!=-1)
+
+=====================================================================
+INTEGRALS INVOLVING A2 + U2, A > 0
+=====================================================================
+
+68. the integral of the square root of a squared plus u squared, end root, d u equals u over two the square root of a squared plus u squared, end root, plus a squared over two ln (u plus the square root of a squared plus u squared, end root,) plus C (∫sqrt(a^2+u^2) du=(u)/(2)sqrt(a^2+u^2)+(a^2)/(2)ln (u+sqrt(a^2+u^2))+C)
+
+69. the integral of u squared the square root of a squared plus u squared, end root, d u equals u over eight (a squared plus two u squared)the square root of a squared plus u squared, end root, minus a to the power four over eight ln (u plus the square root of a squared plus u squared, end root,) plus C (∫u^2sqrt(a^2+u^2) du=(u)/(8)(a^2+2u^2)sqrt(a^2+u^2)-(a^4)/(8)ln (u+sqrt(a^2+u^2))+C)
+
+70. the integral of the square root of a squared plus u squared, end root, over u d u equals the square root of a squared plus u squared, end root, minus a ln | a plus the square root of a squared plus u squared, end root, over u | plus C (∫(sqrt(a^2+u^2))/(u) du=sqrt(a^2+u^2)-a ln |(a+sqrt(a^2+u^2))/(u)|+C)
+
+71. the integral of the square root of a squared plus u squared, end root, over u squared d u equals minus the square root of a squared plus u squared, end root, over u plus ln (u plus the square root of a squared plus u squared, end root,) plus C (∫(sqrt(a^2+u^2))/(u^2) du=-(sqrt(a^2+u^2))/(u)+ln (u+sqrt(a^2+u^2))+C)
+
+72. the integral of d u over the square root of a squared plus u squared, end root, equals ln (u plus the square root of a squared plus u squared, end root,) plus C (∫(du)/(sqrt(a^2+u^2))=ln (u+sqrt(a^2+u^2))+C)
+
+73. the integral of u squared d u over the square root of a squared plus u squared, end root, equals u over two (the square root of a squared plus u squared, end root,) minus a squared over two ln (u plus the square root of a squared plus u squared, end root,) plus C (∫(u^2 du)/(sqrt(a^2+u^2))=(u)/(2)(sqrt(a^2+u^2))-(a^2)/(2)ln (u+sqrt(a^2+u^2))+C)
+
+74. the integral of d u over u the square root of a squared plus u squared, end root, equals minus one over a ln | the square root of a squared plus u squared, end root, plus a over u | plus C (∫(du)/(usqrt(a^2+u^2))=-(1)/(a)ln |(sqrt(a^2+u^2)+a)/(u)|+C)
+
+75. the integral of d u over u squared the square root of a squared plus u squared, end root, equals minus the square root of a squared plus u squared, end root, over a squared u plus C (∫(du)/(u^2sqrt(a^2+u^2))=-(sqrt(a^2+u^2))/(a^2u)+C)
+
+76. the integral of d u over (a squared plus u squared) to the power three / two equals u over a squared the square root of a squared plus u squared, end root, plus C (∫(du)/((a^2+u^2)^(3/2))=(u)/(a^2sqrt(a^2+u^2))+C)
+
+=====================================================================
+INTEGRALS INVOLVING U2 − A2, A > 0
+=====================================================================
+
+77. the integral of the square root of u squared minus a squared, end root, d u equals u over two the square root of u squared minus a squared, end root, minus a squared over two ln | u plus the square root of u squared minus a squared, end root, | plus C (∫sqrt(u^2-a^2) du=(u)/(2)sqrt(u^2-a^2)-(a^2)/(2)ln |u+sqrt(u^2-a^2)|+C)
+
+78. the integral of u squared the square root of u squared minus a squared, end root, d u equals u over eight (two u squared minus a squared)the square root of u squared minus a squared, end root, minus a to the power four over eight ln | u plus the square root of u squared minus a squared, end root, | plus C (∫u^2sqrt(u^2-a^2) du=(u)/(8)(2u^2-a^2)sqrt(u^2-a^2)-(a^4)/(8)ln |u+sqrt(u^2-a^2)|+C)
+
+79. the integral of the square root of u squared minus a squared, end root, over u d u equals the square root of u squared minus a squared, end root, minus a cos to the power negative one a over | u | plus C (∫(sqrt(u^2-a^2))/(u) du=sqrt(u^2-a^2)-acos^(-1)(a)/(|u|)+C)
+
+80. the integral of the square root of u squared minus a squared, end root, over u squared d u equals minus the square root of u squared minus a squared, end root, over u plus ln | u plus the square root of u squared minus a squared, end root, | plus C (∫(sqrt(u^2-a^2))/(u^2) du=-(sqrt(u^2-a^2))/(u)+ln |u+sqrt(u^2-a^2)|+C)
+
+81. the integral of d u over the square root of u squared minus a squared, end root, equals ln | u plus the square root of u squared minus a squared, end root, | plus C (∫(du)/(sqrt(u^2-a^2))=ln |u+sqrt(u^2-a^2)|+C)
+
+82. the integral of u squared d u over the square root of u squared minus a squared, end root, equals u over two the square root of u squared minus a squared, end root, plus a squared over two ln | u plus the square root of u squared minus a squared, end root, | plus C (∫(u^2 du)/(sqrt(u^2-a^2))=(u)/(2)sqrt(u^2-a^2)+(a^2)/(2)ln |u+sqrt(u^2-a^2)|+C)
+
+83. the integral of d u over u squared the square root of u squared minus a squared, end root, equals the square root of u squared minus a squared, end root, over a squared u plus C (∫(du)/(u^2sqrt(u^2-a^2))=(sqrt(u^2-a^2))/(a^2u)+C)
+
+84a. the integral of d u over (u squared minus a squared) to the power three / two equals minus u over a squared the square root of u squared minus a squared, end root, plus C (∫(du)/((u^2-a^2)^(3/2))=-(u)/(a^2sqrt(u^2-a^2))+C)
+
+84b. the integral of d u over u squared minus a squared equals one over two a ln |u minus a over u plus a | plus C (∫(du)/(u^2-a^2)=(1)/(2a)ln|(u-a)/(u+a)|+C)
+
+=====================================================================
+
+Print page 669.
+
+INTEGRALS INVOLVING A2 − U2, A > 0
+=====================================================================
+
+85. the integral of the square root of a squared minus u squared, end root, d u equals u over two the square root of a squared minus u squared, end root, plus a squared over two sin to the power negative one u over a plus C (∫sqrt(a^2-u^2) du=(u)/(2)sqrt(a^2-u^2)+(a^2)/(2)sin^(-1)(u)/(a)+C)
+
+86. the integral of u squared the square root of a squared minus u squared, end root, d u equals u over eight (two u squared minus a squared)the square root of a squared minus u squared, end root, plus a to the power four over eight sin to the power negative one u over a plus C (∫u^2sqrt(a^2-u^2) du=(u)/(8)(2u^2-a^2)sqrt(a^2-u^2)+(a^4)/(8)sin^(-1)(u)/(a)+C)
+
+87. the integral of the square root of a squared minus u squared, end root, over u d u equals the square root of a squared minus u squared, end root, minus a ln | a plus the square root of a squared minus u squared, end root, over u | plus C (∫(sqrt(a^2-u^2))/(u) du=sqrt(a^2-u^2)-aln |(a+sqrt(a^2-u^2))/(u)|+C)
+
+88. the integral of the square root of a squared minus u squared, end root, over u squared d u equals minus one over u the square root of a squared minus u squared, end root, minus sin to the power negative one u over a plus C (∫(sqrt(a^2-u^2))/(u^2) du=-(1)/(u)sqrt(a^2-u^2)-sin^(-1)(u)/(a)+C)
+
+89. the integral of u squared d u over the square root of a squared minus u squared, end root, equals minus u over two the square root of a squared minus u squared, end root, plus a squared over two sin to the power negative one u over a plus C (∫(u^2 du)/(sqrt(a^2-u^2))=-(u)/(2)sqrt(a^2-u^2)+(a^2)/(2)sin^(-1)(u)/(a)+C)
+
+90. the integral of d u over u the square root of a squared minus u squared, end root, equals minus one over a ln | a plus the square root of a squared minus u squared, end root, over u | plus C (∫(du)/(usqrt(a^2-u^2))=-(1)/(a)ln |(a+sqrt(a^2-u^2))/(u)|+C)
+
+91. the integral of d u over u squared the square root of a squared minus u squared, end root, equals minus one over a squared u the square root of a squared minus u squared, end root, plus C (∫(du)/(u^2sqrt(a^2-u^2))=-(1)/(a^2u)sqrt(a^2-u^2)+C)
+
+92. the integral of (a squared minus u squared) to the power three / two d u equals minus u over eight (two u squared minus five a squared)the square root of a squared minus u squared, end root, plus three a to the power four over eight sin to the power negative one u over a plus C (∫(a^2-u^2)^(3/2) du=-(u)/(8)(2u^2-5a^2)sqrt(a^2-u^2)+(3a^4)/(8)sin^(-1)(u)/(a)+C)
+
+93a. the integral of d u over (a squared minus u squared) to the power three / two equals u over a squared the square root of a squared minus u squared, end root, plus C (∫(du)/((a^2-u^2)^(3/2))=(u)/(a^2sqrt(a^2-u^2))+C)
+
+93b. the integral of d u over a squared minus u squared equals one over two a ln |u plus a over u minus a | plus C (∫(du)/(a^2-u^2)=(1)/(2a)ln|(u+a)/(u-a)|+C)
+
+=====================================================================
+INTEGRALS INVOLVING 2AU − U2, A > 0
+=====================================================================
+
+94. the integral of the square root of two a u minus u squared, end root, d u equals u minus a over two the square root of two a u minus u squared, end root, plus a squared over two cos to the power negative one (a minus u over a) plus C (∫sqrt(2au-u^2) du=(u-a)/(2)sqrt(2au-u^2)+(a^2)/(2)cos^(-1)((a-u)/(a))+C)
+
+95. the integral of d u over the square root of two a u minus u squared, end root, equals cos to the power negative one (a minus u over a) plus C (∫(du)/(sqrt(2au-u^2))=cos^(-1)((a-u)/(a))+C)
+
+96. the integral of u the square root of two a u minus u squared, end root, d u equals two u squared minus a u minus three a squared over six the square root of two a u minus u squared, end root, plus a cubed over two cos to the power negative one (a minus u over a) plus C (∫usqrt(2au-u^2) du=(2u^2-au-3a^2)/(6)sqrt(2au-u^2)+(a^3)/(2)cos^(-1)((a-u)/(a))+C)
+
+97. the integral of d u over u the square root of two a u minus u squared, end root, equals minus the square root of two a u minus u squared, end root, over a u plus C (∫(du)/(usqrt(2au-u^2))=-(sqrt(2au-u^2))/(au)+C)
+
+=====================================================================
+INTEGRALS INVOLVING A + BU, A ≠ 0
+=====================================================================
+
+98. the integral of u d u over a plus b u equals one over b squared (a plus b u minus a ln | a plus b u |) plus C (∫(u du)/(a+bu)=(1)/(b^2)(a+bu-aln |a+bu|)+C)
+
+99. the integral of u squared d u over a plus b u equals one over two b cubed [(a plus b u) squared minus four a of a plus b u plus two a squared ln | a plus b u | ] plus C (∫(u^2 du)/(a+bu)=(1)/(2b^3)[(a+bu)^2-4a(a+bu)+2a^2ln |a+bu|]+C)
+
+100. the integral of d u over u of a plus b u equals one over a ln | u over a plus b u | plus C (∫(du)/(u(a+bu))=(1)/(a)ln |(u)/(a+bu)|+C)
+
+101. the integral of d u over u squared (a plus b u) equals minus one over a u plus b over a squared ln | a plus b u over u | plus C (∫(du)/(u^2(a+bu))=-(1)/(au)+(b)/(a^2)ln |(a+bu)/(u)|+C)
+
+102. the integral of u d u over (a plus b u) squared equals a over b squared (a plus b u) plus one over b squared ln | a plus b u | plus C (∫(u du)/((a+bu)^2)=(a)/(b^2(a+bu))+(1)/(b^2)ln |a+bu|+C)
+
+103. the integral of u d u over u (a plus b u) squared equals one over a of a plus b u minus one over a squared ln | a plus b u over u | plus C (∫(u du)/(u (a+bu)^2)=(1)/(a(a+bu))-(1)/(a^2)ln |(a+bu)/(u)|+C)
+[Edition note — source defect, flagged in place: as printed (in both the publisher's source and the PDF, book p. 669), the integrand's numerator carries a stray u: u du over u times (a plus b u) squared. Differentiating the antiderivative printed here gives one over u times (a plus b u) squared — verified by computation for this edition (a = 2, b = 3) — so the entry is correct for the integrand d u over u (a plus b u) squared, and the printed numerator's extra u is a typesetting slip in the book itself. The entry above is carried exactly as printed.]
+
+Print page 670.
+
+104. the integral of u squared d u over (a plus b u) squared equals one over b cubed (a plus b u minus a squared over a plus b u minus two a ln | a plus b u |) plus C (∫(u^2 du)/((a+bu)^2)=(1)/(b^3)(a+bu-(a^2)/(a+bu)-2aln |a+bu|)+C)
+
+105. the integral of u the square root of a plus b u, end root, d u equals two over fifteen b squared (three b u minus two a)(a plus b u) to the power three / two plus C (∫usqrt(a+bu) du=(2)/(15b^2)(3bu-2a)(a+bu)^(3/2)+C)
+
+106. the integral of u d u over the square root of a plus b u, end root, equals two over three b squared (b u minus two a)the square root of a plus b u, end root, plus C (∫(u du)/(sqrt(a+bu))=(2)/(3b^2)(bu-2a)sqrt(a+bu)+C)
+
+107. the integral of u squared d u over the square root of a plus b u, end root, equals two over fifteen b cubed (eight a squared plus three b squared u squared minus four a b u)the square root of a plus b u, end root, plus C (∫(u^2 du)/(sqrt(a+bu))=(2)/(15b^3)(8a^2+3b^2u^2-4abu)sqrt(a+bu)+C)
+
+108. the integral of d u over u the square root of a plus b u, end root, equals one over the square root of a, end root, ln | the square root of a plus b u, end root, minus the square root of a, end root, over the square root of a plus b u, end root, plus the square root of a, end root, | plus C, if a is greater than zero (∫(du)/(usqrt(a+bu))=(1)/(sqrt(a))ln |(sqrt(a+bu)-sqrt(a))/(sqrt(a+bu)+sqrt(a))|+C,if a>0) ; equals two over the square root of minus a, end root, tan minus one the square root of a plus b u over minus a, end root, plus C, if a is less than zero (=(2)/(sqrt(-a))tan-1sqrt((a+bu)/(-a))+C,if a<0)
+
+109. the integral of the square root of a plus b u, end root, over u d u equals two the square root of a plus b u, end root, plus a the integral of d u over u the square root of a plus b u, end root, (∫(sqrt(a+bu))/(u) du=2sqrt(a+bu)+a∫(du)/(usqrt(a+bu)))
+
+110. the integral of the square root of a plus b u, end root, over u squared d u equals minus the square root of a plus b u, end root, over u plus b over two the integral of d u over u the square root of a plus b u, end root, (∫(sqrt(a+bu))/(u^2) du=-(sqrt(a+bu))/(u)+(b)/(2)∫(du)/(usqrt(a+bu)))
+
+111. the integral of u to the power n the square root of a plus b u, end root, d u equals two over b of two n plus three [u to the power n (a plus b u) to the power three / two minus n a the integral of u to the power n minus one the square root of a plus b u, end root, d u ] (∫u^nsqrt(a+bu) du=(2)/(b(2n+3))[u^n(a+bu)^(3/2)-na∫u^(n-1)sqrt(a+bu) du])
+
+112. the integral of u to the power n d u over the square root of a plus b u, end root, equals two u to the power n the square root of a plus b u, end root, over b of two n plus one minus two n a over b of two n plus one the integral of u to the power n minus one d u over the square root of a plus b u, end root, (∫(u^n du)/(sqrt(a+bu))=(2u^nsqrt(a+bu))/(b(2n+1))-(2na)/(b(2n+1))∫(u^(n-1) du)/(sqrt(a+bu)))
+
+113. the integral of d u over u to the power n the square root of a plus b u, end root, equals minus the square root of a plus b u, end root, over a of n minus one u to the power n minus one minus b of two n minus three over two a of n minus one the integral of d u over u to the power n minus one the square root of a plus b u, end root, (∫(du)/(u^nsqrt(a+bu))=-(sqrt(a+bu))/(a(n-1)u^(n-1))-(b(2n-3))/(2a(n-1))∫(du)/(u^(n-1)sqrt(a+bu)))
+
+
+=====================================================================
+APPENDIX B — TABLE OF DERIVATIVES
+Every entry is carried in full, in the book's numbering (entries 1–36).
+=====================================================================
+
+=====================================================================
+GENERAL FORMULAS
+=====================================================================
+
+Print page 671.
+
+1. d over d x (c) equals zero ((d)/(dx)(c)=0)
+
+2. d over d x (f of x plus g of x) equals f prime of x plus g prime of x ((d)/(dx)(f(x)+g(x))=f^'(x)+g^'(x))
+
+3. d over d x (f of x g of x) equals f prime of x g of x plus f of x g prime of x ((d)/(dx)(f(x)g(x))=f^'(x)g(x)+f(x)g^'(x))
+
+4. d over d x (x to the power n) equals n x to the power n minus one, for real numbers n ((d)/(dx)(x^n)=nx^(n-1), for real numbers n)
+
+5. d over d x (c f of x) equals c f prime of x ((d)/(dx)(cf(x))=cf^'(x))
+
+6. d over d x (f of x minus g of x) equals f prime of x minus g prime of x ((d)/(dx)(f(x)-g(x))=f^'(x)-g^'(x))
+
+7. d over d x (f of x over g of x) equals g of x f prime of x minus f of x g prime of x over (g of x) squared ((d)/(dx)((f(x))/(g(x)))=(g(x)f^'(x)-f(x)g^'(x))/((g(x))^2))
+
+8. d over d x [f of g of x ] equals f prime of g of x times g prime of x ((d)/(dx)[f(g(x))]=f^'(g(x))*g^'(x))
+
+=====================================================================
+TRIGONOMETRIC FUNCTIONS
+=====================================================================
+
+9. d over d x (sin x) equals cos x ((d)/(dx)(sin x)=cos x)
+
+10. d over d x (tan x) equals sec squared x ((d)/(dx)(tanx)=sec^2x)
+
+11. d over d x (sec x) equals sec x tan x ((d)/(dx)(secx)=sec x tan x)
+
+12. d over d x (cos x) equals minus sin x ((d)/(dx)(cos x)=-sin x)
+
+13. d over d x (cot x) equals minus csc squared x ((d)/(dx)(cotx)=-csc^2x)
+
+14. d over d x (csc x) equals minus csc x cot x ((d)/(dx)(cscx)=-csc x cot x)
+
+=====================================================================
+INVERSE TRIGONOMETRIC FUNCTIONS
+=====================================================================
+
+15. d over d x (sin to the power negative one x) equals one over the square root of one minus x squared, end root, ((d)/(dx)(sin^(-1)x)=(1)/(sqrt(1-x^2)))
+
+16. d over d x (tan to the power negative one x) equals one over one plus x squared ((d)/(dx)(tan^(-1)x)=(1)/(1+x^2))
+
+17. d over d x (sec to the power negative one x) equals one over | x | the square root of x squared minus one, end root, ((d)/(dx)(sec^(-1)x)=(1)/(|x|sqrt(x^2-1)))
+
+18. d over d x (cos to the power negative one x) equals minus one over the square root of one minus x squared, end root, ((d)/(dx)(cos^(-1)x)=-(1)/(sqrt(1-x^2)))
+
+19. d over d x (cot to the power negative one x) equals minus one over one plus x squared ((d)/(dx)(cot^(-1)x)=-(1)/(1+x^2))
+
+20. d over d x (csc to the power negative one x) equals minus one over | x | the square root of x squared minus one, end root, ((d)/(dx)(csc^(-1)x)=-(1)/(|x|sqrt(x^2-1)))
+
+=====================================================================
+EXPONENTIAL AND LOGARITHMIC FUNCTIONS
+=====================================================================
+
+21. d over d x (e to the power x) equals e to the power x ((d)/(dx)(e^x)=e^x)
+
+22. d over d x (ln | x |) equals one over x ((d)/(dx)(ln |x|)=(1)/(x))
+
+23. d over d x (b to the power x) equals b to the power x ln b ((d)/(dx)(b^x)=b^xln b)
+
+24. d over d x (log sub b x) equals one over x ln b ((d)/(dx)(log_bx)=(1)/(x ln b))
+
+=====================================================================
+HYPERBOLIC FUNCTIONS
+=====================================================================
+
+25. d over d x (sinh x) equals cosh x ((d)/(dx)(sinh x)=cosh x)
+
+26. d over d x (tanh x) equals sech squared x ((d)/(dx)(tanh x)=sech^2 x)
+
+Print page 672.
+
+27. d over d x (sech x) equals minus sech x tanh x ((d)/(dx)(sech x)=-sech x tanh x)
+
+28. d over d x (cosh x) equals sinh x ((d)/(dx)(cosh x)=sinh x)
+
+29. d over d x (coth x) equals minus csch squared x ((d)/(dx)(coth x)=-csch^2 x)
+
+30. d over d x (csch x) equals minus csch x coth x ((d)/(dx)(csch x)=-csch x coth x)
+
+=====================================================================
+INVERSE HYPERBOLIC FUNCTIONS
+=====================================================================
+
+31. d over d x (sinh to the power negative one x) equals one over the square root of x squared plus one, end root, ((d)/(dx)(sinh^(-1)x)=(1)/(sqrt(x^2+1)))
+
+32. d over d x (tanh to the power negative one x) equals one over one minus x squared (| x | is less than one) ((d)/(dx)(tanh^(-1)x)=(1)/(1-x^2)(|x|<1))
+
+33. d over d x (sech to the power negative one x) equals minus one over x the square root of one minus x squared, end root, (zero is less than x is less than one) ((d)/(dx)(sech^(-1)x)=-(1)/(xsqrt(1-x^2)) (0<x<1))
+
+34. d over d x (cosh to the power negative one x) equals one over the square root of x squared minus one, end root, (x is greater than one) ((d)/(dx)(cosh^(-1)x)=(1)/(sqrt(x^2-1)) (x>1))
+
+35. d over d x (coth to the power negative one x) equals one over one minus x squared (| x | is greater than one) ((d)/(dx)(coth^(-1)x)=(1)/(1-x^2) (|x|>1))
+
+36. d over d x (csch to the power negative one x) equals minus one over | x | the square root of one plus x squared, end root, (x is not equal to zero) ((d)/(dx)(csch^(-1)x)=-(1)/(|x|sqrt(1+x^2)) (x!=0))
+
+
+=====================================================================
+APPENDIX C — REVIEW OF PRE-CALCULUS
+=====================================================================
+
+HOW THE FIGURES IN THIS APPENDIX ARE HANDLED: this appendix carries four
+figures, and all four are schematic (labeled geometric shapes and
+triangles — no function and no data). Each is described in words below
+from the publisher's own description, which carries every label and
+every formula printed in the figure. The limit is disclosed here, as
+it is wherever it applies: a graph can be read in this way only when it is backed by a function or
+by data, not from a freehand schematic drawing, so no figure in this appendix
+is given a graph reading. This appendix has no exercises, no
+worked examples, and no learning objectives in the source; it is a
+formula reference, and every formula in it is carried below.
+
+=====================================================================
+
+Print page 673.
+
+FORMULAS FROM GEOMETRY
+=====================================================================
+
+A stands for area, V stands for volume, and S stands for lateral surface area. (The book's own labels: A = area, V = Volume, S = lateral surface area.)
+
+FIGURE (unnumbered in the book).
+The publisher's own description of this figure: The figure shows five geometric figures. The first is a parallelogram with height labeled as h and base as b. Below the figure is the formula for area, A = bh. The second is a triangle with height labeled as h and base as b. Below the figure is the formula for area, A = (1/2)bh.. The third is a trapezoid with the top horizontal side labeled as a, height as h, and base as b. Below the figure is the formula for area, A = (1/2)(a + b)h. The fourth is a circle with radius labeled as r. Below the figure is the formula for area, A= (pi)(r^2), and the formula for circumference, C = 2(pi)r. The fifth is a sector of a circle with radius labeled as r, sector length as s, and angle as theta. Below the figure is the formula for area, A = (1/2)r^2(theta), and sector length, s = r(theta) (theta in radians).
+
+FIGURE (unnumbered in the book).
+The publisher's own description of this figure: The figure shows three solid figures. The first is a cylinder with height labeled as h and radius as r. Below the figure are the formulas for volume, V = (pi)(r^2)h, and surface area, S = 2(pi)rh. The second is a cone with height labeled as h, radius as r, and lateral side length as l. Below the figure are the formulas for volume, V = (1/3)(pi)(r^2)h, and surface area, S = (pi)rl. The third is a sphere with radius labeled as r. Below the figure are the formulas for volume, V = (4/3)(pi)(r^3), and surface area, S = 4(pi)r^2.
+
+=====================================================================
+FORMULAS FROM ALGEBRA
+=====================================================================
+
+---------------------------------------------------------------------
+LAWS OF EXPONENTS
+---------------------------------------------------------------------
+
+Formula: x to the power m x to the power n equals x to the power m plus n (x^mx^n=x^(m+n))
+Formula: x to the power m over x to the power n equals x to the power m minus n ((x^m)/(x^n)=x^(m-n))
+Formula: (x to the power m) to the power n equals x to the power m n ((x^m)^n=x^(mn))
+Formula: x to the power minus n equals one over x to the power n (x^(-n)=(1)/(x^n))
+Formula: (x y) to the power n equals x to the power n y to the power n ((xy)^n=x^ny^n)
+Formula: (x over y) to the power n equals x to the power n over y to the power n (((x)/(y))^n=(x^n)/(y^n))
+Formula: x to the power one / n equals the n root of x, end root, (x^(1/n)=root[n](x))
+Formula: the n root of x y, end root, equals the n root of x, end root, the n root of y, end root, (root[n](xy)=root[n](x)root[n](y))
+Formula: the n root of x over y, end root, equals the n root of x, end root, over the n root of y, end root, (root[n]((x)/(y))=(root[n](x))/(root[n](y)))
+Formula: x to the power m / n equals the n root of x to the power m, end root, equals (the n root of x, end root,) to the power m (x^(m/n)=root[n](x^m)=(root[n](x))^m)
+
+---------------------------------------------------------------------
+SPECIAL FACTORIZATIONS
+---------------------------------------------------------------------
+
+Formula: x squared minus y squared equals (x plus y)(x minus y) (x^2-y^2=(x+y)(x-y))
+Formula: x cubed plus y cubed equals (x plus y)(x squared minus x y plus y squared) (x^3+y^3=(x+y)(x^2-xy+y^2))
+Formula: x cubed minus y cubed equals (x minus y)(x squared plus x y plus y squared) (x^3-y^3=(x-y)(x^2+xy+y^2))
+
+---------------------------------------------------------------------
+QUADRATIC FORMULA
+---------------------------------------------------------------------
+
+If a x squared plus b x plus c equals zero, (ax^2+bx+c=0,) then x equals minus b plus or minus the square root of b squared minus four a c, end root, over two a. (x=(-b+/-sqrt(b^2-4ac))/(2a).)
+
+---------------------------------------------------------------------
+BINOMIAL THEOREM
+---------------------------------------------------------------------
+
+(a plus b) to the power n equals a to the power n plus (the binomial coefficient n choose one, end coefficient,)a to the power n minus one b plus (the binomial coefficient n choose two, end coefficient,)a to the power n minus two b squared plus ⋯ plus (the binomial coefficient n choose n minus one, end coefficient,)a b to the power n minus one plus b to the power n, ((a+b)^n=a^n+(C(n,1))a^(n-1)b+(C(n,2))a^(n-2)b^2+⋯+(C(n,n-1))ab^(n-1)+b^n,)
+
+where (the binomial coefficient n choose k, end coefficient,) equals n of n minus one (n minus two) ⋯ (n minus k plus one) over k of k minus one (k minus two) ⋯ three times two times one equals n factorial over k factorial(n minus k) factorial ((C(n,k))=(n(n-1)(n-2)⋯(n-k+1))/(k(k-1)(k-2)⋯3⋅2⋅1)=(n!)/(k!(n-k)!))
+
+=====================================================================
+
+Print page 674.
+
+FORMULAS FROM TRIGONOMETRY
+=====================================================================
+
+---------------------------------------------------------------------
+RIGHT-ANGLE TRIGONOMETRY
+---------------------------------------------------------------------
+
+Formula: sin theta equals opp over hyp (sin theta=(opp)/(hyp))
+Formula: csc theta equals hyp over opp (csc theta=(hyp)/(opp))
+Formula: cos theta equals adj over hyp (cos theta=(adj)/(hyp))
+Formula: sec theta equals hyp over adj (sec theta=(hyp)/(adj))
+Formula: tan theta equals opp over adj (tan theta=(opp)/(adj))
+Formula: cot theta equals adj over opp (cot theta=(adj)/(opp))
+
+FIGURE (unnumbered in the book).
+The publisher's own description of this figure: The figure shows a right triangle with the longest side labeled hyp, the shorter leg labeled as opp, and the longer leg labeled as adj. The angle between the hypotenuse and the adjacent side is labeled theta.
+
+---------------------------------------------------------------------
+TRIGONOMETRIC FUNCTIONS OF IMPORTANT ANGLES
+---------------------------------------------------------------------
+
+TABLE (unnumbered in the book), row by row:
+Publisher's summary of this table: This is a table with five columns and six rows. The first row is a header row, and has the entries theta, Raidians, sin theta, cos theta, tan theta. The second row has the entries 0 degrees, 0, 0, 1, and 0. The third row has the entries 30 degrees, pi/6, ½, (the square root of 3)/2, and (the square root of 3)/3. The fourth row reads 45 degrees, pi/4, (the square root of 2)/2, (the square root of 2)/2, and 1. The fifth row reads 60 degrees, pi/3, (the square root of 3)/2, 1/2, and the square root of 3. The sixth row reads 90 degrees, pi/2, 1, 0, and blank.
+Column headings: theta | Radians | sin theta | cos theta | tan theta
+Row 1: zero ° | zero | zero | one | zero
+Row 2: thirty ° (30°) | π / 6 (pi/6) | one / two (1/2) | the square root of three, end root, / two (sqrt(3)/2) | the square root of three, end root, / three (sqrt(3)/3)
+Row 3: forty-five ° (45°) | π / 4 (pi/4) | the square root of two, end root, / two (sqrt(2)/2) | the square root of two, end root, / two (sqrt(2)/2) | one
+Row 4: sixty ° (60°) | π / 3 (pi/3) | the square root of three, end root, / two (sqrt(3)/2) | one / two (1/2) | the square root of three, end root, (sqrt(3))
+Row 5: ninety ° (90°) | π / two (pi/2) | one | zero | —
+[Edition note: the dash in the last cell is the book's own mark — the tangent of ninety degrees (pi over two) is undefined.]
+
+---------------------------------------------------------------------
+FUNDAMENTAL IDENTITIES
+---------------------------------------------------------------------
+
+Formula: sin squared theta plus cos squared theta equals one (sin^2theta+cos^2theta=1)
+Formula: sin (minus theta) equals minus sin theta (sin(- theta)=-sin theta)
+Formula: one plus tan squared theta equals sec squared theta (1+tan^2theta=sec^2theta)
+Formula: cos (minus theta) equals cos theta (cos(- theta)=cos theta)
+Formula: one plus cot squared theta equals csc squared theta (1+cot^2theta=csc^2theta)
+Formula: tan (minus theta) equals minus tan theta (tan(- theta)=-tan theta)
+Formula: sin (pi over two minus theta) equals cos theta (sin((pi)/(2)-theta)=cos theta)
+Formula: sin (theta plus two pi) equals sin theta (sin(theta+2pi)=sin theta)
+Formula: cos (pi over two minus theta) equals sin theta (cos((pi)/(2)-theta)=sin theta)
+Formula: cos (theta plus two pi) equals cos theta (cos(theta+2pi)=cos theta)
+Formula: tan (pi over two minus theta) equals cot theta (tan((pi)/(2)-theta)=cot theta)
+Formula: tan (theta plus pi) equals tan theta (tan(theta+pi)=tan theta)
+
+---------------------------------------------------------------------
+LAW OF SINES
+---------------------------------------------------------------------
+
+sin A over a equals sin B over b equals sin C over c ((sin A)/(a)=(sin B)/(b)=(sin C)/(c))
+
+FIGURE (unnumbered in the book).
+The publisher's own description of this figure: The figure shows a nonright triangle with vertices labeled A, B, and C. The side opposite angle A is labeled a. The side opposite angle B is labeled b. The side opposite angle C is labeled c.
+
+---------------------------------------------------------------------
+
+Print page 675.
+
+LAW OF COSINES
+---------------------------------------------------------------------
+
+Formula: a squared equals b squared plus c squared minus two b c cos A (a^2=b^2+c^2-2bc cos A)
+Formula: b squared equals a squared plus c squared minus two a c cos B (b^2=a^2+c^2-2ac cos B)
+Formula: c squared equals a squared plus b squared minus two a b cos C (c^2=a^2+b^2-2ab cos C)
+
+---------------------------------------------------------------------
+ADDITION AND SUBTRACTION FORMULAS
+---------------------------------------------------------------------
+
+Formula: sin (x plus y) equals sin x cos y plus cos x sin y (sin (x+y)=sin x cos y+cos x sin y)
+Formula: sin (x minus y) equals sin x cos y minus cos x sin y (sin (x-y)=sin x cos y-cos x sin y)
+Formula: cos (x plus y) equals cos x cos y minus sin x sin y (cos (x+y)=cos x cos y-sin x sin y)
+Formula: cos (x minus y) equals cos x cos y plus sin x sin y (cos (x-y)=cos x cos y+sin x sin y)
+Formula: tan (x plus y) equals tan x plus tan y over one minus tan x tan y (tan (x+y)=(tan x+tan y)/(1-tan x tan y))
+Formula: tan (x minus y) equals tan x minus tan y over one plus tan x tan y (tan(x-y)=(tan x-tan y)/(1+tan x tan y))
+
+---------------------------------------------------------------------
+DOUBLE-ANGLE FORMULAS
+---------------------------------------------------------------------
+
+Formula: sin two x equals two sin x cos x (sin 2x=2 sin x cos x)
+Formula: cos two x equals cos squared x minus sin squared x equals two cos squared x minus one equals one minus two sin squared x (cos 2x=cos^2x-sin^2x=2 cos^2x-1=1-2 sin^2x)
+Formula: tan two x equals two tan x over one minus tan squared x (tan 2x=(2 tan x)/(1-tan^2x))
+
+---------------------------------------------------------------------
+HALF-ANGLE FORMULAS
+---------------------------------------------------------------------
+
+Formula: sin squared x equals one minus cos two x over two (sin^2x=(1-cos 2x)/(2))
+Formula: cos squared x equals one plus cos two x over two (cos^2x=(1+cos 2x)/(2))
+
+
+=====================================================================
+DISCLOSURES — WHAT THIS EDITION CARRIES, HOW IT WAS VERIFIED, AND
+WHAT COULD NOT BE TRANSFERRED
+=====================================================================
+
+CARRIED, IN FULL: the Preface (the only front-matter module in the publisher's source; 20 sections and subsections, 22 paragraphs, 3 lists
+with 20 items, 2 images described from the publisher's own descriptions);
+Appendix A, Table of Integrals: all 115 entries (numbered 1–113, with
+84a/84b and 93a/93b as the book prints them), in 10 titled groups, each
+entry spoken in words first with compact notation after; Appendix B,
+Table of Derivatives: all 36 entries in 6 titled groups, the same way;
+Appendix C, Review of Pre-Calculus: all 15 sections and subsections —
+every formula group carried formula by formula (45 formulas, plus the
+Quadratic Formula statement, the Binomial Theorem with its coefficient
+formula, and the Law of Sines), the one table carried row by row with
+its headings in words (a header row and 5 data rows), and all 4 figures
+described from the publisher's own descriptions.
+
+VERIFICATION: entry counts were checked against the publisher's source after the entries were prepared (115 of 115 integral entries, 36 of 36 derivative
+entries, no gaps or duplicates in the numbering). A computation sample
+was cross-checked by exact computation: 54 checks in all — 34 Appendix A checks
+(33 ordinary entries spanning all ten groups, including two reduction
+formulas verified through the book's own lower entries, both cases of
+entry 108, and entry 103 tested both ways), 14 Appendix B checks
+spanning all six groups, and 6 Appendix C identity checks. Result: 53
+of 54 pass; the one failure is the deliberate test of Appendix A entry
+103 against its integrand as literally printed, which fails by design —
+see the defect note at that entry. The printed PDF (a copy verified as the publisher's genuine file) was read directly for Appendix A entries 85–113,
+Appendix B entries 1–36, and Appendix C pages 673–674: every entry read
+agrees with this edition.
+
+SOURCE DEFECTS FOUND (carried as printed, flagged — never silently
+fixed): (1) Appendix A entry 103: the printed integrand carries a stray
+u in its numerator, in both the publisher's source and the printed book (p. 669); the
+printed antiderivative belongs to the integrand without that u, as
+verified by differentiation. Flagged in place at the entry. (2) The
+publisher's summary of Appendix C's angle table misspells its second
+heading as "Raidians"; the table's own heading row, carried in this
+edition, reads "Radians", as does the printed book (p. 674). The summary
+is carried verbatim, as the publisher's. (3) The count of Appendix C taken when this edition was prepared lists its one table as 6 data rows; the table is 6 rows in total — a
+header row and 5 data rows — and all 6 rows are carried.
+
+NOT CARRIED / GAPS: (1) No recordings were made for the back matter while its text was being built, and no
+figure in the back matter is function-backed, so no graph readings arise from it. (2) The book's Answer
+Key and table of contents exist only in the PDF and are not part of the publisher's source; the Answer Key is a key, not content — it was used to cross-check the chapter answers — and it is not
+converted here. Appendix C has no exercises and no answer key of its
+own, so there are no back-matter answers to carry. (3) External links
+named in the Preface (OpenStax.org, OER Commons) are named in place but
+cannot be transferred into a spoken text edition. (4) One rendering
+wart is disclosed rather than hidden: in Appendix A entry 108, second
+case, the inverse tangent is spoken "tan minus one" (the source encodes
+that one exponent differently from every other inverse function in the
+tables, which are spoken "to the power negative one"); the compact
+notation there is unambiguous.
