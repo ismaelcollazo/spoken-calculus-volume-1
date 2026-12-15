@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Calculus Volume 1 — Spoken Edition — Index</title></head>
 <body><h1>Calculus Volume 1 — Spoken Edition</h1>
-<p>754 pages with audio, in book order, every entry labeled by print page first — the number a teacher means; the book-order count follows it. Total running time, measured from the audio files: 68:51:27 (247886.9 seconds). 7 print pages carry no audio and are passed over in the list: print pages 6, 104, 294, 436, 664, 676, 761. The front door (README.md) accounts for each of them. The Contents list below jumps by name to the first page of every unit — Preface, Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, Backmatter, Answer Key, Index — and the search box finds any print page or unit by name. Every play control is labeled with its print page. Generated at packaging time from the final manifest — every entry traces to that manifest row, and every running time is measured from the packaged audio file itself.</p>
+<p>754 pages with audio, in book order, every entry labeled by print page first — the number a teacher means; the book-order count follows it. Total running time, measured from the audio files: 68:51:27 (247886.9 seconds). 7 print pages carry no audio and are passed over in the list: print pages 6, 104, 294, 436, 664, 676, 761. The front door (README.md) accounts for each of them. The Contents list below jumps by name to the first page of every unit — Preface, Chapter 1, Chapter 2, Chapter 3, Chapter 4, Chapter 5, Chapter 6, Backmatter, Answer Key, Index — and the search box finds any print page or unit in this edition by name. Every play control is labeled with its print page. Generated at packaging time from the final manifest — every entry traces to that manifest row, and every running time is measured from the packaged audio file itself.</p>
 <form role="search" id="player-search-form" action="#" method="get">
-<label for="player-search">Search by print page number or unit name</label>
+<label for="player-search">Search by print page number, unit name, or page range, such as 10 to 15</label>
 <input type="search" id="player-search" name="q" placeholder="e.g. 381 or Chapter 1">
 <button type="submit">Search</button>
 </form>
@@ -790,6 +790,101 @@
   var out = document.getElementById('player-search-result');
   function norm(s) { return s.toLowerCase().replace(/\s+/g, ' ').trim(); }
   function squish(s) { return norm(s).replace(/ /g, ''); }
+
+  // The search PLAYS (owner design, Dec 14, 2026 —
+  // as simple as possible for a blind listener): a
+  // print page plays that page; a page range plays
+  // its pages in order, back to back, each starting
+  // when the one before it ends; a unit name plays
+  // the unit's first page. The submit is the
+  // listener's gesture, so the sound starts from the
+  // handler — nobody hunts for a play button after
+  // searching. Focus moves to the playing control
+  // and the live region says what is playing.
+  var run = null;
+  function stopRun() {
+    if (!run) { return; }
+    if (run.current) {
+      run.current.removeEventListener('ended', onEnded);
+      if (run.current.pause) { run.current.pause(); }
+    }
+    run = null;
+  }
+  function onEnded() {
+    if (!run || this !== run.current) { return; }
+    run.i += 1;
+    if (run.i < run.items.length) {
+      playCurrent();
+    } else {
+      var desc = run.desc;
+      run = null;
+      if (desc) {
+        out.textContent = 'Finished playing ' + desc + '.';
+      }
+    }
+  }
+  function playCurrent() {
+    var my = run;
+    var el = my.items[my.i];
+    my.current = el;
+    el.addEventListener('ended', onEnded);
+    if (my.lead && my.i === 0) {
+      out.textContent = my.lead;
+    } else if (my.desc) {
+      out.textContent = 'Playing print page ' + my.anns[my.i] +
+        ' of ' + my.desc + '.';
+    } else {
+      out.textContent = 'Playing print page ' + my.anns[my.i] + '.';
+    }
+    if (el.scrollIntoView) { el.scrollIntoView(); }
+    if (el.focus) { el.focus({ preventScroll: true }); }
+    var p = el.play();
+    if (p && p.catch) {
+      p.catch(function () {
+        if (run !== my) { return; }
+        // The browser would not start the sound by
+        // itself (autoplay rules): the playing
+        // control stands focused and named, so one
+        // press on it plays this page, and the run
+        // continues from its end as designed.
+        out.textContent = 'Press play to hear print page ' +
+          my.anns[my.i] +
+          (my.desc ? ' of ' + my.desc : '') + '.';
+      });
+    }
+  }
+  function startRun(items, anns, desc, lead) {
+    stopRun();
+    if (!items.length) { return; }
+    run = { items: items, anns: anns, desc: desc, lead: lead,
+            i: 0, current: null };
+    playCurrent();
+  }
+  function pageAudio(holder) {
+    if (!holder) { return null; }
+    var au = holder.querySelector ?
+      holder.querySelector('audio') : null;
+    if (!au && holder.tagName !== 'LI' && holder.parentElement) {
+      au = holder.parentElement.querySelector('audio');
+    }
+    return au;
+  }
+  function showEntry(el) {
+    // Move the student to an entry that carries no
+    // audio to play (a no-audio note entry): scroll
+    // it into view and land focus on it, the way
+    // playCurrent lands focus on a playing control.
+    // The entry is made focusable for the move
+    // (UPV3 newcomer finding N-1, Dec 15, 2026).
+    if (!el) { return; }
+    if (el.setAttribute) {
+      var hasTab = el.getAttribute ? el.getAttribute('tabindex') : null;
+      if (!hasTab) { el.setAttribute('tabindex', '-1'); }
+    }
+    if (el.scrollIntoView) { el.scrollIntoView(); }
+    if (el.focus) { el.focus({ preventScroll: true }); }
+  }
+
   form.addEventListener('submit', function (ev) {
     ev.preventDefault();
     var q = norm(input.value);
@@ -797,7 +892,32 @@
       out.textContent = 'Type a print page number or a unit name, for example 381 or Chapter 1.';
       return;
     }
-    var target = null, label = '';
+    // A page range — '10 to 15', 'pages 10 to 15',
+    // '10-15' — plays its pages in order. Pages in
+    // the range with no audio are passed over; the
+    // announcement names the page actually playing.
+    var rg = q.match(/^(?:print pages? |pages? )?(\d+)\s*(?:to|-)\s*(\d+)$/);
+    if (rg) {
+      var a = parseInt(rg[1], 10), b = parseInt(rg[2], 10);
+      if (a > b) { var sw = a; a = b; b = sw; }
+      var items = [], anns = [];
+      for (var pg = a; pg <= b; pg++) {
+        var au = pageAudio(
+          document.getElementById('print-page-' + pg));
+        if (au) { items.push(au); anns.push(pg); }
+      }
+      if (!items.length) {
+        out.textContent = 'There is no audio for print pages ' + a + ' to ' + b + ' in this edition.';
+        return;
+      }
+      if (items.length === 1) {
+        startRun(items, anns, null, null);
+      } else {
+        startRun(items, anns, 'pages ' + a + ' to ' + b, null);
+      }
+      return;
+    }
+    var target = null, label = '', unitMatch = false;
     var m = q.match(/^(?:print page |page )?(\d+)$/);
     var numeric = !!m;
     if (m) {
@@ -806,15 +926,25 @@
     }
     if (!target && !numeric) {
       var links = document.querySelectorAll('nav a');
+      // 'Appendix', 'Appendix A', 'Appendix B' — the
+      // singular and lettered forms a teacher uses —
+      // reach the Appendices unit: its Contents name
+      // is the plural, which the plain substring test
+      // cannot match from the singular (UPV3 newcomer
+      // finding F-1, Dec 14, 2026).
+      var appendixAlias = /^appendix( [a-z])?$/.test(q);
       for (var i = 0; i < links.length; i++) {
-        if (norm(links[i].textContent).indexOf(q) !== -1 ||
-            squish(links[i].textContent).indexOf(squish(q)) !== -1) {
+        var linkText = norm(links[i].textContent);
+        if (linkText.indexOf(q) !== -1 ||
+            squish(links[i].textContent).indexOf(squish(q)) !== -1 ||
+            (appendixAlias && linkText.indexOf('appendices') === 0)) {
           var href = links[i].getAttribute('href');
           if (href && href.charAt(0) === '#') {
             var anchor = document.getElementById(href.slice(1));
             if (anchor) {
               target = anchor.closest ? (anchor.closest('li') || anchor) : anchor;
               label = links[i].textContent;
+              unitMatch = true;
             }
           }
           break;
@@ -822,12 +952,55 @@
       }
     }
     if (target) {
-      target.setAttribute('tabindex', '-1');
-      if (target.scrollIntoView) { target.scrollIntoView(); }
-      if (target.focus) { target.focus({ preventScroll: true }); }
-      out.textContent = 'Found: ' + label + '.';
+      var audio = pageAudio(target);
+      if (audio) {
+        var ann = (target.id &&
+                   target.id.indexOf('print-page-') === 0) ?
+          target.id.slice('print-page-'.length) : label;
+        var lead = null;
+        if (unitMatch) {
+          var uname = label.replace(
+            /\s*—\s*starts at print page.*$/, '');
+          lead = 'Playing ' + uname + ' — print page ' +
+            ann + '.';
+        }
+        startRun([audio], [ann], null, lead);
+      } else if (numeric) {
+        // The target IS this page's entry — a
+        // no-audio note entry standing in the list
+        // at its place. Never announce 'no entry'
+        // for it: say the page carries no audio and
+        // its note entry stands in the list, and
+        // move the student to that entry (UPV3
+        // newcomer finding N-1, Dec 15, 2026).
+        showEntry(target);
+        out.textContent = 'Print page ' + parseInt(m[1], 10) + ' carries no audio in this edition: its note entry stands in the list at its place, and the search has moved to that entry.';
+      } else {
+        showEntry(target);
+        out.textContent = 'There is no audio for ' + label + ' in this edition.';
+      }
     } else if (numeric) {
-      out.textContent = 'There is no entry for print page ' + parseInt(m[1], 10) + ': that page carries no audio in this edition.';
+      var n = parseInt(m[1], 10);
+      // A number outside the book's own span of print
+      // pages is not a silent page of this book — say
+      // so, distinctly from the no-audio reason given
+      // for blank/separator pages inside the span
+      // (UPV3 newcomer finding F-2, Dec 14, 2026).
+      var spanLo = null, spanHi = null;
+      var entries = document.querySelectorAll('[id^="print-page-"]');
+      for (var j = 0; j < entries.length; j++) {
+        var pn = parseInt(
+          entries[j].id.slice('print-page-'.length), 10);
+        if (!isNaN(pn)) {
+          if (spanLo === null || pn < spanLo) { spanLo = pn; }
+          if (spanHi === null || pn > spanHi) { spanHi = pn; }
+        }
+      }
+      if (spanLo !== null && (n < spanLo || n > spanHi)) {
+        out.textContent = 'Print page ' + n + ' is not a page of this book: this edition runs from print page ' + spanLo + ' to print page ' + spanHi + '.';
+      } else {
+        out.textContent = 'There is no entry for print page ' + n + ': that page carries no audio in this edition.';
+      }
     } else {
       out.textContent = 'No entry matches "' + input.value + '". Try a print page number, or a unit name such as Chapter 1.';
     }
